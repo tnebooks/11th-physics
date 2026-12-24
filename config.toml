@@ -26,3 +26,9 @@ title = '11th இயற்பியல்'
 languageName = 'தமிழ்'
 contentDir = 'content.ta'
 weight = 2
+
+[security]
+  enableInlineShortcodes = true
+  allowContent = ['(?i)text/markdown', '(?i)text/html']
+[security.funcs]
+  getenv = ['^HUGO_','CONTEXT','BUILD_PRODUCTION']

@@ -4,6 +4,64 @@ categories:
     - kinetic-theory-of-gases
 weight: 9
 summary: "This chapter explains the behavior of gases at the molecular level using the kinetic theory, which relates macroscopic properties like pressure, temperature, and volume to the microscopic motion of gas molecules. It covers the assumptions of the kinetic theory, the derivation of the ideal gas equation, and concepts such as mean free path, root-mean-square speed, and the distribution of molecular speeds. The chapter also discusses the degrees of freedom, the principle of equipartition of energy, and the specific heat capacities of gases based on their molecular structure."
+references:
+  videos:
+    - custom:
+        title: "Kinetic Theory of Gases and its Postulates"
+        desc: "Kinetic Theory of Gases and its Postulates"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db1d38c2-769a-4f77-8541-b918c905467f.mp4"
+    - custom:
+        title: "Expression for pressure exerted by a gas"
+        desc: "Expression for pressure exerted by a gas"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/37bc89c0-2330-11ef-af80-29f53adc8888.mp4"
+    - custom:
+        title: "Expression for pressure exerted by a gas"
+        desc: "Expression for pressure exerted by a gas"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f9f4a40-383e-11ef-8f79-838d1c7d8729.mp4"
+    - custom:
+        title: "Kinetic interpretation of temperature"
+        desc: "Kinetic interpretation of temperature"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6d1ae860-338d-11ef-86b7-d3c525c86bfa.mp4"
+    - custom:
+        title: "Boyle's law, Charle’s law and Avogadro law"
+        desc: "Boyle's law, Charle’s law and Avogadro law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54c2ccaa-b0d2-40d6-ab3b-98a224c03c1e.mp4"
+    - custom:
+        title: "Speed of gas molecules – Part 1"
+        desc: "Speed of gas molecules – Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6cc958a7-1c74-478a-b0b2-763709e668cb.mp4"
+    - custom:
+        title: "Speed of gas molecules – Part 2"
+        desc: "Speed of gas molecules – Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/05af6b81-0439-486e-83df-127082624384.mp4"
+    - custom:
+        title: "Maxwell-boltzmann speed distribution function"
+        desc: "Maxwell-boltzmann speed distribution function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63632c30-bb98-485e-9fd6-88e58024a134.mp4"
+    - custom:
+        title: "Degrees of freedom definition"
+        desc: "Degrees of freedom definition"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4775280-ed1a-11ee-95a5-6b71184f4bcb.mp4"
+    - custom:
+        title: "Monoatomic molecule"
+        desc: "Monoatomic molecule"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d12e8190-0142-11ef-9b4c-21b42fde1553.mp4"
+    - custom:
+        title: "Triatomic molecule"
+        desc: "Triatomic molecule"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/32bca510-0150-11ef-a2cf-c54466456774.mp4"
+    - custom:
+        title: "Law of equipartition of Energy and its application in specific heat of a gas"
+        desc: "Law of equipartition of Energy and its application in specific heat of a gas"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0220090-4893-4942-924a-51746c651522.mp4"
+    - custom:
+        title: "Mean free path"
+        desc: "Mean free path"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f7d74910-5d55-11f0-a653-8533f4d7f821.mp4"
+    - custom:
+        title: "Brownian motion"
+        desc: "Brownian motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0fa9de1f-be79-4fe7-bb75-bfb51f8dbd7c.mp4"
 ---
 
 # Unit 9: Kinetic Theory of Gases

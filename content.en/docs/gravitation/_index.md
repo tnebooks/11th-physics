@@ -4,6 +4,104 @@ categories:
     - gravitation
 weight: 6
 summary: "This chapter explores the universal law of gravitation proposed by Newton, which states that every particle in the universe attracts every other particle with a force proportional to the product of their masses and inversely proportional to the square of the distance between them. It covers concepts such as gravitational field, gravitational potential energy, and the variation of acceleration due to gravity with altitude, depth, and rotation of the Earth. The chapter also discusses Kepler's laws of planetary motion, orbital velocity, escape speed, and phenomena like tides and satellite motion."
+references:
+  videos:
+    - custom:
+        title: "Introduction and Kepler’s First Law"
+        desc: "Introduction and Kepler’s First Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4c2e1380-b778-11ed-acf8-05b1930c3cd4.mp4"
+    - custom:
+        title: "Kepler’s Second Law"
+        desc: "Kepler’s Second Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dca4f4b0-b778-11ed-8148-4d151e56d03d.mp4"
+    - custom:
+        title: "Kepler’s Laws of Planetary Motion"
+        desc: "Kepler’s Laws of Planetary Motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/50dadba0-859f-11f0-899c-394895e37854.mp4"
+    - custom:
+        title: "Kepler’s Laws of Planetary Motion, Part 2"
+        desc: "Kepler’s Laws of Planetary Motion, Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5850ba00-85ac-11f0-8bcf-4bf5b9c5b8b6.mp4"
+    - custom:
+        title: "Kepler’s Laws of Planetary Motion, Part 2"
+        desc: "Kepler’s Laws of Planetary Motion, Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1cad84c9-73a8-495d-8fcf-514ad2ae4614.mp4"
+    - custom:
+        title: "Newton’s Law of Gravitation"
+        desc: "Newton’s Law of Gravitation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e6f66d70-b982-11ed-bd05-b36e1e2fff54.mp4"
+    - custom:
+        title: "Gravitation - Example 6.1"
+        desc: "Gravitation - Example 6.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bc43e10-bc20-11ed-ad06-59f58677c020.mp4"
+    - custom:
+        title: "Forces responsible Planetary Motion"
+        desc: "Forces responsible Planetary Motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/37037424-7011-4dff-8801-ea1bf21a17eb.mp4"
+    - custom:
+        title: "Gravitation - Example 6.2 (11 - தொகுதி 1)"
+        desc: "Gravitation - Example 6.2 (11 - தொகுதி 1)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f1565c50-d47e-11ed-a3d2-41623a17dfec.mp4"
+    - custom:
+        title: "Important features of gravitational force"
+        desc: "Important features of gravitational force"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/68e86830-d47f-11ed-948a-1bb2607457fb.mp4"
+    - custom:
+        title: "Gravitational Constant"
+        desc: "Gravitational Constant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7347b8a0-bc27-11ed-824b-497a4ba70059.m4v"
+    - custom:
+        title: "Properties of gravitational field"
+        desc: "Properties of gravitational field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/588fc570-e341-11ed-b81c-9ba3eebfcd5e.mp4"
+    - custom:
+        title: "Gravitational field"
+        desc: "Gravitational field"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4b3e7a60-f002-11ed-8454-1b9502ac0f36.mp4"
+    - custom:
+        title: "Gravitation- Example 6.3"
+        desc: "Gravitation- Example 6.3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb95e690-e103-11ed-9307-7bf48ed8a226.mp4"
+    - custom:
+        title: "Gravitational potential energy near the surface of the earth (M-Gravitation 15)"
+        desc: "Gravitational potential energy near the surface of the earth (M-Gravitation 15)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c300100-837c-11ee-a55b-2f2e37621238.mp4"
+    - custom:
+        title: "Gravitational potential (M-Gravitation 16)"
+        desc: "Gravitational potential (M-Gravitation 16)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aef5b700-883f-11ee-b9c8-f77861499157.mp4"
+    - custom:
+        title: "Relation Between Gravitational Field and Acceleration Due to Gravity"
+        desc: "Relation Between Gravitational Field and Acceleration Due to Gravity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71932870-b982-11ed-bd05-b36e1e2fff54.m4v"
+    - custom:
+        title: "Variation of acceleration due to gravity (g) with altitude"
+        desc: "Variation of acceleration due to gravity (g) with altitude"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/02ba7df0-014d-11ee-87b2-33abfe663e6c.mp4"
+    - custom:
+        title: "Variation of g with latitude"
+        desc: "Variation of g with latitude"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eab247c0-ffb1-11ed-be9d-11a6a611e329.mp4"
+    - custom:
+        title: "Escape speed"
+        desc: "Escape speed"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdffc8c0-df1e-11ef-8939-e149b33fbbcd.mp4"
+    - custom:
+        title: "Satellites, orbital speed and time period"
+        desc: "Satellites, orbital speed and time period"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6e8b149b-b36e-4a67-aa7e-fbc4703679e6.mp4"
+    - custom:
+        title: "Energy of an Orbiting Satellite"
+        desc: "Energy of an Orbiting Satellite"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7160f735-99c2-408c-a9a4-dba5ed4d2f68.mp4"
+    - custom:
+        title: "Apparent weight in elevators"
+        desc: "Apparent weight in elevators"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f13e84a0-738b-11f0-9c0c-c7eaf524c1ef.mp4"
+    - custom:
+        title: "Recent developments of astronomy and gravitation"
+        desc: "Recent developments of astronomy and gravitation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/05f3ce11-0ee3-4fd8-9847-b2650bfe5b73.mp4"
 ---
 
 **Learning Objectives**

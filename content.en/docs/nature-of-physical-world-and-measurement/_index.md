@@ -6,19 +6,168 @@ weight: 1
 summary: "This chapter introduces the fundamental concepts of physics, exploring how physical quantities are classified into fundamental and derived types, and emphasizes the importance of measurement and units in understanding the natural world. It discusses the International System of Units (SI), dimensional analysis, and the significance of accuracy and precision in scientific measurements. The chapter also highlights the role of physics in explaining natural phenomena, from the microscopic realm of atoms to the vastness of the universe."
 
 references:
-    links:
-        - "[Gravity and Orbits](https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_en.html)"
-        - "[John Travoltage](https://phet.colorado.edu/sims/html/john-travoltage/latest/john-travoltage_en.html)"
-        - "[Pendulum Lab](https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_en.html)"
-        - "[Masses and Springs](https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_en.html)"
-    
-    books:
-        - b1:
-            title: "Nature of Physical World and Measurement"
-            url: "https://ncert.nic.in/textbook/pdf/keph101.pdf"
-        - b2:
-            title: "Units and Measurements"
-            url: "https://ncert.nic.in/textbook/pdf/keph101.pdf"
+  videos:
+    - custom:
+        title: "Steps in scientific method"
+        desc: "Steps in scientific method"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3f0d6b9b-55a9-4edf-a39f-84a23cf475b8.mp4"
+    - custom:
+        title: "Knowing various branches in Physics"
+        desc: "Knowing various branches in Physics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f946f983-4463-4fe1-bda2-64e067bd5e17.mp4"
+    - custom:
+        title: "Physics in relation to Technology and Society"
+        desc: "Physics in relation to Technology and Society"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63066cfa-9f30-43cf-b209-65c9b6f32989.mp4"
+    - custom:
+        title: "Measurements of fundamental quantities Part - 2"
+        desc: "Measurements of fundamental quantities Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f55643c0-095b-11ef-ad89-530b5f6939d0.mp4"
+    - custom:
+        title: "Angular units"
+        desc: "Angular units"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/840800c0-393d-11ef-925c-49ed01b2d8d2.mp4"
+    - custom:
+        title: "Vernier Calipers"
+        desc: "Vernier Calipers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/806e2260-ec34-11ee-84d0-d9e80282893d.mp4"
+    - custom:
+        title: "Screw gauge – Part II (JEE Mains PYQs)"
+        desc: "Screw gauge – Part II (JEE Mains PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/766a8500-f9a0-11ee-9f39-91a48efae5bd.mp4"
+    - custom:
+        title: "Screw gauge – Part I (Concepts)"
+        desc: "Screw gauge – Part I (Concepts)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a1487cb0-fcb0-11ee-b6a2-df55ca5de325.mp4"
+    - custom:
+        title: "Vernier and screw gauge"
+        desc: "Vernier and screw gauge"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c1f0990-39d8-11ef-8e65-37987397c2f4.mp4"
+    - custom:
+        title: "vernier and screw gauge"
+        desc: "vernier and screw gauge"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdee4490-4015-11ef-8133-0f1c73de7015.mp4"
+    - custom:
+        title: "Vernier and screw gauge"
+        desc: "Vernier and screw gauge"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53ba8ac0-4502-11ef-a800-77746dae9092.mp4"
+    - custom:
+        title: "screw gauge, Part - 2"
+        desc: "screw gauge, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36665360-4c13-11ef-bf27-6dcd7842f263.mp4"
+    - custom:
+        title: "Vernier Callipers, Part - 3"
+        desc: "Vernier Callipers, Part - 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b4a5d920-5948-11ef-8a25-b3d5358ec301.mp4"
+    - custom:
+        title: "Parallax method"
+        desc: "Parallax method"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/084c8a20-1c2b-11ef-a340-c34bf5f24e25.mp4"
+    - custom:
+        title: "Radar pulse method"
+        desc: "Radar pulse method"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d3e28394-9e56-4c73-b6cf-fbfcb49c8c82.mp4"
+    - custom:
+        title: "MEASUREMENT OF TIME"
+        desc: "MEASUREMENT OF TIME"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bb3fb180-cf58-11ef-8b8e-57982aa42c1f.mp4"
+    - custom:
+        title: "precision and accuracy"
+        desc: "precision and accuracy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b6f5ee0-c9a7-11ee-9c53-ad45bff67581.mp4"
+    - custom:
+        title: "Errors in Measurements"
+        desc: "Errors in Measurements"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/94c8ea30-646e-11ef-8bbb-ddc379124624.mp4"
+    - custom:
+        title: "Error Analysis"
+        desc: "Error Analysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4913c470-eb74-11ee-a90f-5987c00b70c7. Error analysis_480"
+    - custom:
+        title: "Error Analysis"
+        desc: "Error Analysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/84aa0910-613d-11ef-b997-bf4e16405ade.mp4"
+    - custom:
+        title: "Propagation of Errors"
+        desc: "Propagation of Errors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1d5b3a70-9b7d-11ef-ad92-893f15a853fe.mp4"
+    - custom:
+        title: "SIGNIFICANT FIGURES & ROUNDING OFF RULES"
+        desc: "SIGNIFICANT FIGURES & ROUNDING OFF RULES"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1a170000-e904-11ee-a037-21e2b50471e1.mp4"
+    - custom:
+        title: "Dimensional Analysis - Part 1"
+        desc: "Dimensional Analysis - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/52e04660-6739-11ed-8aab-f37509b938bb.m4v"
+    - custom:
+        title: "Dimensional Analysis - Part 2"
+        desc: "Dimensional Analysis - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9424b230-a2fa-11ed-8abc-8f60651a46d8.mp4"
+    - custom:
+        title: "Physical Quantities & Dimensional Analysis Part - 1"
+        desc: "Physical Quantities & Dimensional Analysis Part - 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5a2e8fa0-e8f0-11ee-847c-5715bdbbb89c. Dimensional analysis part 1_480"
+    - custom:
+        title: "Physical Quantities & Dimensional Analysis Part 2"
+        desc: "Physical Quantities & Dimensional Analysis Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d52e9e80-eb74-11ee-928e-39067dbca558. Dimensional analysis part 2_480"
+    - custom:
+        title: "Dimensions of Physical Quantities"
+        desc: "Dimensions of Physical Quantities"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf798b20-3e0f-11ef-afc9-17e010fc15e9.mp4"
+    - custom:
+        title: "Dimensional analysis, Part - 1"
+        desc: "Dimensional analysis, Part - 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8994ae0-48e7-11f0-8a37-b135e1f35d28.mp4"
+    - custom:
+        title: "Dimensional analysis, Part - 2"
+        desc: "Dimensional analysis, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/85469320-a418-11ef-862d-77c2fefb4df1.mp4"
+    - custom:
+        title: "Application of Dimensional Analysis"
+        desc: "Application of Dimensional Analysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2c0d59f0-673a-11ed-8427-935261189989.m4v"
+    - custom:
+        title: "Conversion of a physical quantity from one system of units to another - Part 1"
+        desc: "Conversion of a physical quantity from one system of units to another - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9c447690-673a-11ed-8427-935261189989.m4v"
+    - custom:
+        title: "Conversion of a physical quantity from one system of units to another - Part 2"
+        desc: "Conversion of a physical quantity from one system of units to another - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0171a5b0-673b-11ed-8427-935261189989.m4v"
+    - custom:
+        title: "Dimensional analysis, Part - 3"
+        desc: "Dimensional analysis, Part - 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66f16c60-5273-11f0-b9e7-572e27956d4c.mp4"
+    - custom:
+        title: "Principle of Homogeneity of dimensions"
+        desc: "Principle of Homogeneity of dimensions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/82b73d30-6743-11ed-8a5d-17e22fd79d86.mp4"
+    - custom:
+        title: "Establishing the relation among various physical quantities"
+        desc: "Establishing the relation among various physical quantities"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51d93d00-6741-11ed-8a5d-17e22fd79d86.m4v"
+    - custom:
+        title: "Dimensional Analysis Problem - Part 1"
+        desc: "Dimensional Analysis Problem - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/056db180-6746-11ed-8a5d-17e22fd79d86.MP4"
+    - custom:
+        title: "Dimensional Analysis Problem - Part 2"
+        desc: "Dimensional Analysis Problem - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d6276d0-6746-11ed-8a5d-17e22fd79d86.m4v"
+  links:
+    - "[Gravity and Orbits](https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_en.html)"
+    - "[John Travoltage](https://phet.colorado.edu/sims/html/john-travoltage/latest/john-travoltage_en.html)"
+    - "[Pendulum Lab](https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_en.html)"
+    - "[Masses and Springs](https://phet.colorado.edu/sims/html/masses-and-springs/latest/masses-and-springs_en.html)"
+
+  books:
+    - b1:
+        title: "Nature of Physical World and Measurement"
+        url: "https://ncert.nic.in/textbook/pdf/keph101.pdf"
+    - b2:
+        title: "Units and Measurements"
+        url: "https://ncert.nic.in/textbook/pdf/keph101.pdf"
 ---
 
 

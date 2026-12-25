@@ -6,6 +6,88 @@ weight: 10
 extensions:
     - katex
 summary: "This chapter studies the periodic and oscillatory motions of objects, focusing on simple harmonic motion (SHM) as the most fundamental type of oscillation characterized by a restoring force proportional to displacement. It covers the kinematics and dynamics of SHM, including equations of displacement, velocity, acceleration, energy, and time period, along with concepts like phase, frequency, and angular frequency. The chapter also discusses different types of pendulums, damped and forced oscillations, and the phenomenon of resonance, highlighting their importance in various physical systems."
+references:
+  videos:
+    - custom:
+        title: "Simple Harmonic motion"
+        desc: "Simple Harmonic motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/993e0030-a5ac-11ef-865a-fda381be7764.mp4"
+    - custom:
+        title: "SHM - Displacement,Velocity,Acceleration at different instant of time-graph, Part - 2"
+        desc: "SHM - Displacement,Velocity,Acceleration at different instant of time-graph, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/23b0a049-3091-489b-8f87-2aeda53c3b16.mp4"
+    - custom:
+        title: "SHM - Displacement,Velocity,Acceleration at different instant of time-graph, Part -1"
+        desc: "SHM - Displacement,Velocity,Acceleration at different instant of time-graph, Part -1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0cb9e90f-890c-4be2-bf11-fae065d08bf7.mp4"
+    - custom:
+        title: "Time period, frequency, phase, phase difference and epoch in SHM"
+        desc: "Time period, frequency, phase, phase difference and epoch in SHM"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/afb8c328-e6aa-482f-a39f-f9e3867c5183.mp4"
+    - custom:
+        title: "Angular simple harmonic motion"
+        desc: "Angular simple harmonic motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4de5ec50-71c3-11ef-8795-23e18c899c97.mp4"
+    - custom:
+        title: "Comparison of Simple Harmonic Motion and Angular Simple Harmonic Motion"
+        desc: "Comparison of Simple Harmonic Motion and Angular Simple Harmonic Motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/98711ead-1f80-427d-b252-18f0b7cbcfc3.mp4"
+    - custom:
+        title: "Horizontal oscillations"
+        desc: "Horizontal oscillations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e66b10f0-6889-11f0-b70c-43c0326893fa.mp4"
+    - custom:
+        title: "Vertical oscillations"
+        desc: "Vertical oscillations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e978fda0-5b2a-11f0-bcbd-7bd0344417bd.mp4"
+    - custom:
+        title: "Combination of springs"
+        desc: "Combination of springs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a6e720c0-4cfc-11f0-90f5-15198e1061d6.mp4"
+    - custom:
+        title: "spring cut into pieces-effective spring constant"
+        desc: "spring cut into pieces-effective spring constant"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9f33f28a-7e66-49fa-94a8-d389576842d5.mp4"
+    - custom:
+        title: "Laws of simple pendulum"
+        desc: "Laws of simple pendulum"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/592527f2-3251-4882-8270-57ba602d679a.mp4"
+    - custom:
+        title: "Effect of temperature on the length of a simple pendulum"
+        desc: "Effect of temperature on the length of a simple pendulum"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/484a5f8c-9ea7-4ffc-90b2-cf31271a0deb.mp4"
+    - custom:
+        title: "Oscillations of a simple pendulum in a Lift and a Car Part 1"
+        desc: "Oscillations of a simple pendulum in a Lift and a Car Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1e92507a-1ac2-4753-b449-6094140d49be.mp4"
+    - custom:
+        title: "Oscillations of a simple pendulum in a Lift and a Car Part 2"
+        desc: "Oscillations of a simple pendulum in a Lift and a Car Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1d0e1331-ddc4-422e-a1a9-c83e8f0a6f90.mp4"
+    - custom:
+        title: "Oscillation of liquid in a U-tube"
+        desc: "Oscillation of liquid in a U-tube"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4379e183-ddee-486a-a032-3cae8bbcbdcd.mp4"
+    - custom:
+        title: "Energy in Simple Harmonic Motion - Expression for Potential, Kinetic and total energy"
+        desc: "Energy in Simple Harmonic Motion - Expression for Potential, Kinetic and total energy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d92ae330-5961-4565-91ed-94e2432d753a.mp4"
+    - custom:
+        title: "Energy in SHM: Energy graphs"
+        desc: "Energy in SHM: Energy graphs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f977d23-852b-4f92-8470-7e176088dccc.mp4"
+    - custom:
+        title: "Energy in SHM: Conservation of Energy , spring–mass system and simple pendulum"
+        desc: "Energy in SHM: Conservation of Energy , spring–mass system and simple pendulum"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/579e9733-f9dd-4264-9b5b-6f07488f3f09.mp4"
+    - custom:
+        title: "Types of oscillations"
+        desc: "Types of oscillations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f7c734b0-4d08-11f0-90f5-15198e1061d6.mp4"
+    - custom:
+        title: "Resonance"
+        desc: "Resonance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/87db53c0-50eb-11f0-a088-3f9b11aca0f3.mp4"
 ---
 
 

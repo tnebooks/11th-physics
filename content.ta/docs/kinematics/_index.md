@@ -2,6 +2,348 @@
 title: 'இயக்கவியல்'
 weight: 2
 summary: "இந்த அலகு பொருள்களின் இயக்கத்தை, அவற்றை ஏற்படுத்தும் விசைகளைக் கருத்தில் கொள்ளாமல், இடப்பெயர்ச்சி, திசைவேகம் மற்றும் முடுக்கம் போன்ற அளவுருக்களின் அடிப்படையில் ஆய்வு செய்கிறது. இது சீரான மற்றும் சீரற்ற இயக்கம், சீரான முடுக்கமுடைய பொருள்களுக்கான இயக்கச் சமன்பாடுகள், மற்றும் இயக்கத்தைப் பகுப்பாய்வு செய்வதற்கான வரைபட முறைகள் போன்ற கருத்துகளை உள்ளடக்குகிறது. மேலும், இரு பரிமாண இயக்கம், எறிபொருளின் இயக்கம் மற்றும் சார்பு திசைவேகம் ஆகியவற்றையும் இந்த அலகு அறிமுகப்படுத்துகிறது, இது சிக்கலான இயக்கவியலைப் புரிந்துகொள்வதற்கான அடித்தளமாக அமைகிறது."
+references:
+  videos:
+    - custom:
+        title: "இயக்கவியல் - அறிமுகம்"
+        desc: "இயக்கவியல் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/457af290-9d85-11ed-9442-23246b0af109.mp4"
+    - custom:
+        title: "ஓய்வு மற்றும் இயக்கம் பற்றிய கருத்து"
+        desc: "ஓய்வு மற்றும் இயக்கம் பற்றிய கருத்து"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/044e02f0-b3a2-11ef-b232-7b33504858c5.mp4"
+    - custom:
+        title: "குறிப்பாயம்"
+        desc: "குறிப்பாயம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a0398a90-a2fb-11ed-925e-adcb0278abe6.mp4"
+    - custom:
+        title: "ஆய அச்சுத் தொகுப்பு - பகுதி 2 (MFP-30)"
+        desc: "ஆய அச்சுத் தொகுப்பு - பகுதி 2 (MFP-30)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9fce7bb0-6817-11ee-bd7b-ad507f63239a.mp4"
+    - custom:
+        title: "ஆய அச்சுத் தொகுப்பு - பகுதி 1 (MFP-29)"
+        desc: "ஆய அச்சுத் தொகுப்பு - பகுதி 1 (MFP-29)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74fa82c0-6ce1-11ee-bec9-ede70b4987fc.mp4"
+    - custom:
+        title: "இயக்கத்தின் வகைகள்"
+        desc: "இயக்கத்தின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6db1c7c0-d7fd-11ef-a43e-0bda8206415e.mp4"
+    - custom:
+        title: "வெக்டர் ஒரு அறிமுகம் பகுதி 1"
+        desc: "வெக்டர் ஒரு அறிமுகம் பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ef065d00-68be-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "sinθ மற்றும் cosθ வரைபடம் மூலம் விளக்கம்"
+        desc: "sinθ மற்றும் cosθ வரைபடம் மூலம் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7a66810-68c0-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டரின் அரிமுகம்"
+        desc: "வெக்டரின் அரிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5a4bf420-8773-11ee-89c0-2946326e90a8.mp4"
+    - custom:
+        title: "வெக்டரின் பிரதிநிதித்துவம்"
+        desc: "வெக்டரின் பிரதிநிதித்துவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b9c3ae90-9414-11ee-89c9-35b6a2e3bb51.mp4"
+    - custom:
+        title: "வெக்டர் ஒரு அறிமுகம் பகுதி 2"
+        desc: "வெக்டர் ஒரு அறிமுகம் பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4c32bff0-68bf-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டரின் வகைகள்"
+        desc: "வெக்டரின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a91c1fb07ba3400a83a5a7d154baec9f.mp4"
+    - custom:
+        title: "இரு வெக்டர்களின் தொகுபயன் வெக்டர் - பகுதி 1"
+        desc: "இரு வெக்டர்களின் தொகுபயன் வெக்டர் - பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b741f9f0-68bf-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "இரு வெக்டர்களின் தொகுபயன் வெக்டர் - பகுதி 2"
+        desc: "இரு வெக்டர்களின் தொகுபயன் வெக்டர் - பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8920c870-68c0-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர்களின் கூடுதல்"
+        desc: "வெக்டர்களின் கூடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2afdd940-e849-11ee-a1e9-1545d68f0a0c. Vector addition_analytical and graphical_480"
+    - custom:
+        title: "வெக்டர் கூறுகள்"
+        desc: "வெக்டர் கூறுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b4c63b3567b447878a7b14827ce367e2.mp4"
+    - custom:
+        title: "வெக்டர்களின் கூடுதல் (வெக்டர் கூறுகள் முறை)"
+        desc: "வெக்டர்களின் கூடுதல் (வெக்டர் கூறுகள் முறை)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3331e790-e200-11ee-8517-e3e2afcecb9f.mp4"
+    - custom:
+        title: "கார்ட்டீசியன் குறிப்பாயத்தில் வெக்டர்கள் - பகுதி 2"
+        desc: "கார்ட்டீசியன் குறிப்பாயத்தில் வெக்டர்கள் - பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/73f0abd0-68c2-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "செங்குத்து ஓரலகு வெக்டர்கள்"
+        desc: "செங்குத்து ஓரலகு வெக்டர்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/41d31f60-68c3-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர்களுக்கிடையேயான புள்ளி பெருக்கல்"
+        desc: "வெக்டர்களுக்கிடையேயான புள்ளி பெருக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0656d280-68c6-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர் பெருக்கல் - புள்ளிப்பெருக்கல்"
+        desc: "வெக்டர் பெருக்கல் - புள்ளிப்பெருக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9de62a0-0301-11ef-a50b-d9e71a2ce689.mp4"
+    - custom:
+        title: "வெக்டர் பெருக்கல் - புள்ளிப் பெருக்கல்- II (PYQs)"
+        desc: "வெக்டர் பெருக்கல் - புள்ளிப் பெருக்கல்- II (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10b65390-030c-11ef-bde3-912651bdcee6.mp4"
+    - custom:
+        title: "வெக்டர் கூறுகளின் அடிப்படையில் வெக்டர்களின் புள்ளிப் பெருக்கல்"
+        desc: "வெக்டர் கூறுகளின் அடிப்படையில் வெக்டர்களின் புள்ளிப் பெருக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96778f50-68c4-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர் குறித்த கணக்கீடுகள் - பகுதி 1"
+        desc: "வெக்டர் குறித்த கணக்கீடுகள் - பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b8581a0-68c1-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர் குறித்த கணக்கீடுகள் - பகுதி 2"
+        desc: "வெக்டர் குறித்த கணக்கீடுகள் - பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7f6621d0-68c1-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர்களுக்கிடையேயான குறுக்கு பெருக்கல்"
+        desc: "வெக்டர்களுக்கிடையேயான குறுக்கு பெருக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/973f7dc0-68c5-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "இரண்டு வெக்டர்களின் வெக்டர் பெருக்கல்"
+        desc: "இரண்டு வெக்டர்களின் வெக்டர் பெருக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/28431aae6531410d903dc06e1dbc477a.mp4"
+    - custom:
+        title: "வெக்டர் பெருக்கல் - குறுக்குப் பெருக்கல்- II"
+        desc: "வெக்டர் பெருக்கல் - குறுக்குப் பெருக்கல்- II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8721fa00-1817-11ef-9249-25c08b3803f9.mp4"
+    - custom:
+        title: "வெக்டர் பெருக்கல் - குறுக்குப் பெருக்கல்-I"
+        desc: "வெக்டர் பெருக்கல் - குறுக்குப் பெருக்கல்-I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b5cc730-1822-11ef-9249-25c08b3803f9.mp4"
+    - custom:
+        title: "ஓரலகு வெக்டர்களுக்கிடையேயான குறுக்கு பெருக்கல் கணக்கீடுகள்"
+        desc: "ஓரலகு வெக்டர்களுக்கிடையேயான குறுக்கு பெருக்கல் கணக்கீடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8d3cd900-68c3-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "ஓரலகு வெக்டர்களுக்கிடையேயான குறுக்கு பெருக்கல் கணக்கீடுகள் (எளிமையான முறை)"
+        desc: "ஓரலகு வெக்டர்களுக்கிடையேயான குறுக்கு பெருக்கல் கணக்கீடுகள் (எளிமையான முறை)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dfce63f0-68c3-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "வெக்டர் கூறுகளின் அடிப்படையில் வெக்டர்களின் குறுக்கு பெருக்கல்"
+        desc: "வெக்டர் கூறுகளின் அடிப்படையில் வெக்டர்களின் குறுக்கு பெருக்கல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31665730-68c5-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "கார்ட்டீசியன் குறிப்பாயத்தில் வெக்டர்கள் - பகுதி 1"
+        desc: "கார்ட்டீசியன் குறிப்பாயத்தில் வெக்டர்கள் - பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b3c78d0-68c2-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "முப்பரிமாணத்தில் நிலைவெக்டர் (கார்ட்டீசியன் குறிப்பாயம்)"
+        desc: "முப்பரிமாணத்தில் நிலைவெக்டர் (கார்ட்டீசியன் குறிப்பாயம்)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f528cf70-68c2-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "நிலை வெக்டர் குறித்த கணக்கீடுகள்"
+        desc: "நிலை வெக்டர் குறித்த கணக்கீடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6b042340-68c6-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "சார்பு மற்றும் சார்பற்ற மாறிகள் - பகுதி 1"
+        desc: "சார்பு மற்றும் சார்பற்ற மாறிகள் - பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e2f46040-68bc-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "சார்பு மற்றும் சார்பற்ற மாறிகள் பகுதி 2"
+        desc: "சார்பு மற்றும் சார்பற்ற மாறிகள் பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ee81190-02d9-11ee-b69e-5703bf2eec30.mp4"
+    - custom:
+        title: "நேர்விகிதம் மற்றும் எதிர்விகிதம்"
+        desc: "நேர்விகிதம் மற்றும் எதிர்விகிதம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e88408f0-02d9-11ee-b69e-5703bf2eec30.mp4"
+    - custom:
+        title: "சார்புகளின் வகைகள்"
+        desc: "சார்புகளின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e1c0d010-043d-11ee-a830-a1703af68154.mp4"
+    - custom:
+        title: "இயற்பியலில் பெருமம் மற்றும் சிறுமத்தின் பயன்பாடுகள் (MFP-31)"
+        desc: "இயற்பியலில் பெருமம் மற்றும் சிறுமத்தின் பயன்பாடுகள் (MFP-31)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7d81550-7c9a-11ee-88ce-0d1cee5bf38b.mp4"
+    - custom:
+        title: "இயற்பியலில் வகை நுண்கணிதத்தின் பயன்பாடுகள் (MFP-07)"
+        desc: "இயற்பியலில் வகை நுண்கணிதத்தின் பயன்பாடுகள் (MFP-07)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2cf8a420-7d67-11ee-90ef-abf2005c3138.mp4"
+    - custom:
+        title: "இயற்பியலில் முக்கோணவியல் பயன்பாடுகள் (MFP-33)"
+        desc: "இயற்பியலில் முக்கோணவியல் பயன்பாடுகள் (MFP-33)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cfd6e780-5ec5-11ee-9e94-3dbe1e434e23.mp4"
+    - custom:
+        title: "இயற்பியலுக்கான முக்கோணவியல் (MFP-28)"
+        desc: "இயற்பியலுக்கான முக்கோணவியல் (MFP-28)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2c79cf20-5ec6-11ee-9e94-3dbe1e434e23.mp4"
+    - custom:
+        title: "இயற்பியலில் வகைக்கெழுச் சமன்பாட்டின் பயன்பாடுகள் (MFP-32)"
+        desc: "இயற்பியலில் வகைக்கெழுச் சமன்பாட்டின் பயன்பாடுகள் (MFP-32)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10b51810-7593-11ee-a759-056e5bd5f653.mp4"
+    - custom:
+        title: "தொகையீடு"
+        desc: "தொகையீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7c7c28a0-68be-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "இயக்கவியல் - எடுத்துக்காட்டு 2.20"
+        desc: "இயக்கவியல் - எடுத்துக்காட்டு 2.20"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/546fb180-d47d-11ed-a3d2-41623a17dfec.mp4"
+    - custom:
+        title: "சராசரி திசைவேகம்"
+        desc: "சராசரி திசைவேகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c4145c0-ed5b-11ed-8e49-a3b03068f81b.mp4"
+    - custom:
+        title: "வேகம்-கணக்கு எடுத்துக்காட்டு 2.22(M-Kinematics 22)"
+        desc: "வேகம்-கணக்கு எடுத்துக்காட்டு 2.22(M-Kinematics 22)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d824f3e0-1a6a-11ee-b5cd-8b565b92f76e.mp4"
+    - custom:
+        title: "உடனடி திசைவேகம் –எடுத்துக்காட்டு 2.21 (M-Kinematics 21)"
+        desc: "உடனடி திசைவேகம் –எடுத்துக்காட்டு 2.21 (M-Kinematics 21)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c283040-1b2d-11ee-826a-e34c76e62324.mp4"
+    - custom:
+        title: "உடனடி முடுக்கம் (M-Kinematics 20)"
+        desc: "உடனடி முடுக்கம் (M-Kinematics 20)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b60420c0-1ff0-11ee-99db-d5a66ce43433.mp4"
+    - custom:
+        title: "சராசரி வேகம் மற்றும் உடனடி வேகம் சராசரி திசைவேகம் மற்றும் உடனடி திசைவேகம் (M-Kinematics 09)"
+        desc: "சராசரி வேகம் மற்றும் உடனடி வேகம் சராசரி திசைவேகம் மற்றும் உடனடி திசைவேகம் (M-Kinematics 09)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ed1e3480-2228-11ee-ab38-a9aa4ff79540.mp4"
+    - custom:
+        title: "நிலை, திசைவேகம், வேகம் மற்றும் காலம் வரைபடங்கள் (M-Kinematics 23)"
+        desc: "நிலை, திசைவேகம், வேகம் மற்றும் காலம் வரைபடங்கள் (M-Kinematics 23)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e685c420-2558-11ee-b9f3-17431fc9d475.mp4"
+    - custom:
+        title: "சார்பு இயக்கம்: 1D"
+        desc: "சார்பு இயக்கம்: 1D"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a38a220-e4f4-11ee-83e7-1173ad2e39af. Relative motion 1D_480"
+    - custom:
+        title: "ஒரு பரிமாண மற்றும் இருபரிமாண இயக்கத்தில் சார்புத் திசைவேகம் (ஒரே திசையில் செல்லும் போது)"
+        desc: "ஒரு பரிமாண மற்றும் இருபரிமாண இயக்கத்தில் சார்புத் திசைவேகம் (ஒரே திசையில் செல்லும் போது)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59fec920-e5e7-11ee-92c6-7b88731de898.mp4"
+    - custom:
+        title: "ஒரு பரிமாண இயக்கம் - சார்புத் திசைவேகம்"
+        desc: "ஒரு பரிமாண இயக்கம் - சார்புத் திசைவேகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21cd15d0-1d81-11ef-b331-2f19effdf662.mp4"
+    - custom:
+        title: "சார்பு இயக்கம் : 2D"
+        desc: "சார்பு இயக்கம் : 2D"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8b401070-e132-11ee-890a-53fc494545fc.mp4"
+    - custom:
+        title: "ஒரு பரிமாண மற்றும் இருபரிமாண இயக்கத்தில் சார்புத் திசைவேகம் (எதிரெதிர் திசையில் செல்லும் போது)"
+        desc: "ஒரு பரிமாண மற்றும் இருபரிமாண இயக்கத்தில் சார்புத் திசைவேகம் (எதிரெதிர் திசையில் செல்லும் போது)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b2466340-e763-11ee-987a-011c1e116f75.mp4"
+    - custom:
+        title: "சார்பு இயக்கம் : 2D"
+        desc: "சார்பு இயக்கம் : 2D"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76a75940-e06d-11ee-a851-f5ca18e9dc7a. Rain Man problem_Relative velocity_480"
+    - custom:
+        title: "ஒரு பரிமாண மற்றும் இருபரிமாண இயக்கத்தில் சார்புத் திசைவேகம் (θ கோணத்தில் இயங்கும் போது)"
+        desc: "ஒரு பரிமாண மற்றும் இருபரிமாண இயக்கத்தில் சார்புத் திசைவேகம் (θ கோணத்தில் இயங்கும் போது)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eafbb830-fd6a-11ee-bc6d-d9a07a05fbef.mp4"
+    - custom:
+        title: "எதிர் முடுக்கம் மற்றும் எதிர்குறி முடுக்கம் (M-Kinematics 26)"
+        desc: "எதிர் முடுக்கம் மற்றும் எதிர்குறி முடுக்கம் (M-Kinematics 26)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6d7df5c0-8840-11ee-ab3f-9162e29aecbc.mp4"
+    - custom:
+        title: "சராசரி முடுக்கம் – கணக்கு (M-Kinematics 27)"
+        desc: "சராசரி முடுக்கம் – கணக்கு (M-Kinematics 27)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/32a7ed50-5df9-11ee-b58e-23d4c2e7b7e1.mp4"
+    - custom:
+        title: "ஒரு பரிமாண இயக்கம் : பகுதி II"
+        desc: "ஒரு பரிமாண இயக்கம் : பகுதி II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fdf42f40-e388-11ee-805f-33df2b9c7a50. Motion in a straight line Part II_480"
+    - custom:
+        title: "ஒரு பரிமாண இயக்கம்: Part I"
+        desc: "ஒரு பரிமாண இயக்கம்: Part I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dea422c0-e505-11ee-9f71-19ec85a6aeaf. Motion in a straight line-Part I_480"
+    - custom:
+        title: "புவிஈர்ப்பு விசையின் கீழ் இயக்கம் –I"
+        desc: "புவிஈர்ப்பு விசையின் கீழ் இயக்கம் –I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d6c95f0-f98c-11ee-81cd-e56860fb5afb.mp4"
+    - custom:
+        title: "புவிஈர்ப்பு விசையின் கீழ் இயக்கம் –II"
+        desc: "புவிஈர்ப்பு விசையின் கீழ் இயக்கம் –II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7a43930-00ad-11ef-bb1c-0d13057c3d11.mp4"
+    - custom:
+        title: "புவியீர்ப்பினால் இயங்கும் பொருளின் இயக்கச் சமன்பாடுகள்"
+        desc: "புவியீர்ப்பினால் இயங்கும் பொருளின் இயக்கச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb0d2820-19ca-11ef-a9a1-0b83ad4f1077.mp4"
+    - custom:
+        title: "பொருளொன்றை செங்குத்தாக மேல்நோக்கி எறியும் போது இயங்கும் பொருளின் இயக்கச் சமன்பாடுகள்"
+        desc: "பொருளொன்றை செங்குத்தாக மேல்நோக்கி எறியும் போது இயங்கும் பொருளின் இயக்கச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d3993e6-7f12-447a-ad91-08c51ede4308.mp4"
+    - custom:
+        title: "எறிபொருளின் இயக்கம் – அறிமுகம் (M- Kinematics 10)"
+        desc: "எறிபொருளின் இயக்கம் – அறிமுகம் (M- Kinematics 10)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fa8b5000-11b9-11ee-b413-d54a0502b2ac.mp4"
+    - custom:
+        title: "அறிமுகம்"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7d41e20-fd85-11ee-b2a7-a74688858926.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம"
+        desc: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c4d7bfea7e10401292e6f17a20153cb4.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம"
+        desc: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/44de01563b8e4427bb238c2e5654a4bd.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் - தொகுபயன் திசைவேகம் (ஒரு குறிப்பிட்ட நேரத்தில் எறிபொருளின் திசைவேகம் ) (பகுதி-3)"
+        desc: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் - தொகுபயன் திசைவேகம் (ஒரு குறிப்பிட்ட நேரத்தில் எறிபொருளின் திசைவேகம் ) (பகுதி-3)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/616f5e70-2082-11ee-8e91-c307f73fbc55.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் – எறிபொருள் தரையைத் தொடும்போது அதன் வேகம் (பகுதி-4 )"
+        desc: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் – எறிபொருள் தரையைத் தொடும்போது அதன் வேகம் (பகுதி-4 )"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8165890-2084-11ee-8e91-c307f73fbc55.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் - கிடைத்தள நெடுக்கம் பகுதி 2 (M-Kinematics 12)"
+        desc: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் - கிடைத்தள நெடுக்கம் பகுதி 2 (M-Kinematics 12)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c2afd580-5df8-11ee-be48-bd7c9716a58d.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் மற்றும் கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்"
+        desc: "கிடைத்தளத்தில் எறியப்படும் எறிபொருளின் இயக்கம் மற்றும் கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/511928b0-e68b-11ee-b343-f768d05b6c04.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறிபொருளின் இயக்கம் - II"
+        desc: "கிடைத்தளத்தில் எறிபொருளின் இயக்கம் - II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2cb13190-0303-11ef-ab10-3b21f4827804.mp4"
+    - custom:
+        title: "கிடைத்தளத்தில் எறிபொருளின் இயக்கம் - I"
+        desc: "கிடைத்தளத்தில் எறிபொருளின் இயக்கம் - I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61abb530-0481-11ef-bba4-e7c88e8db0c5.mp4"
+    - custom:
+        title: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்"
+        desc: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c5f055a18a09422e98c53a2caa508674.mp4"
+    - custom:
+        title: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம் - எடுத்துக்காட்டு"
+        desc: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம் - எடுத்துக்காட்டு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e908ac0-0b82-11ee-bfe4-e3ca8061ed82.mp4"
+    - custom:
+        title: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம் எடுத்துக்காட்டு - 2.37 (M-Kinematics 17)"
+        desc: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம் எடுத்துக்காட்டு - 2.37 (M-Kinematics 17)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5362abc0-1fd3-11ee-af3c-b526ef04ce5c.mp4"
+    - custom:
+        title: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்- II"
+        desc: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்- II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f59e150-fd74-11ee-9825-216c46117ccb.mp4"
+    - custom:
+        title: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்- I"
+        desc: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்- I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6e92d70-0236-11ef-b602-817cd4dc6f14.mp4"
+    - custom:
+        title: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்"
+        desc: "கிடைத்தளத்துடன் குறிப்பிட்ட கோணத்தில் எறியப்படும் எறிபொருளின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11baef30-2e36-11ef-8f8b-9543abaa8ae1.mp4"
+    - custom:
+        title: "வட்ட இயக்கம்"
+        desc: "வட்ட இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/216f4730-48eb-11ef-bcd4-0ba14913a7c6.mp4"
+    - custom:
+        title: "வட்டப்பாதை இயக்கம"
+        desc: "வட்டப்பாதை இயக்கம"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0444d340-69f8-11ef-a747-ed7ba7b2b816.mp4"
 ---
 
 # அலகு 2

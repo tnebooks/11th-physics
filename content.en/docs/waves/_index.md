@@ -6,6 +6,92 @@ weight: 11
 extensions:
     - katex
 summary: "This chapter deals with the propagation of disturbances through a medium, focusing on mechanical waves such as transverse and longitudinal waves, and their characteristic properties like wavelength, frequency, wave speed, and amplitude. It covers the principle of superposition, interference, reflection, and transmission of waves, along with the formation of standing waves in strings and pipes. The chapter also discusses the Doppler effect, beats, and the speed of sound in different media, providing a comprehensive understanding of wave phenomena in daily life."
+references:
+  videos:
+    - custom:
+        title: "Introduction to Waves - Formation, Types & Characteristics"
+        desc: "Introduction to Waves - Formation, Types & Characteristics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ab0f0be4-5a72-46a0-ac88-559a76df69b9.mp4"
+    - custom:
+        title: "Mechanical and Non-Mechanical Waves"
+        desc: "Mechanical and Non-Mechanical Waves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ce7c3e42-fa31-4f61-8366-45982d9ee411.mp4"
+    - custom:
+        title: "Wavelength, Time period, Angular frequency"
+        desc: "Wavelength, Time period, Angular frequency"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/35128797-7ffc-41c3-a344-fa0c42a347a1.mp4"
+    - custom:
+        title: "Velocity of Longitudinal Waves in an Elastic Medium"
+        desc: "Velocity of Longitudinal Waves in an Elastic Medium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/98b02edd-4581-46f8-9fa4-17cf11a56ee7.mp4"
+    - custom:
+        title: "Velocity of sound in air, Part - 1"
+        desc: "Velocity of sound in air, Part - 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d61ecc80-abf3-11ef-9a34-8f2e694106a2.mp4"
+    - custom:
+        title: "Introduction to Sound Waves"
+        desc: "Introduction to Sound Waves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ff5e3d00-5423-11f0-ae03-c37d3257e2c8.mp4"
+    - custom:
+        title: "Velocity of sound in air, Part - 2"
+        desc: "Velocity of sound in air, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/91839010-571a-11f0-8b82-572f72b711dd.mp4"
+    - custom:
+        title: "Reflecion of sound in different surfaces"
+        desc: "Reflecion of sound in different surfaces"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ccc2790-5b01-11f0-a189-83b7929272b7.mp4"
+    - custom:
+        title: "Stethoscope and Reverberation"
+        desc: "Stethoscope and Reverberation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cd381018-1ec4-4e8c-b60e-2ed721f9bc3b.mp4"
+    - custom:
+        title: "Types of Sound waves"
+        desc: "Types of Sound waves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d31784d-26b3-4c74-86fb-1392d1c82c02.mp4"
+    - custom:
+        title: "Progressive Waves, Part - 1"
+        desc: "Progressive Waves, Part - 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5855d7fc-6364-4300-a354-c66a8e6cbdba.mp4"
+    - custom:
+        title: "Progressive Waves, Part - 2"
+        desc: "Progressive Waves, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c39ba0a-0386-4ebe-9a1a-f5fa6c825022.mp4"
+    - custom:
+        title: "Superposition Principle"
+        desc: "Superposition Principle"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/065106a0-0157-11ee-a274-17c521ebc81c.mp4"
+    - custom:
+        title: "Superposition Principle & Interference of Waves"
+        desc: "Superposition Principle & Interference of Waves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d5794351-2f21-461e-a667-d383d6df41e0.mp4"
+    - custom:
+        title: "Explanation of stationary waves"
+        desc: "Explanation of stationary waves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f4f97b5d-f4bc-4e36-b1bf-0e4649c528d5.mp4"
+    - custom:
+        title: "Stationary waves in Sonometer"
+        desc: "Stationary waves in Sonometer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6bfcad68-17dc-432c-b062-b5794860ccc0.mp4"
+    - custom:
+        title: "Fundamental frequency and overtones"
+        desc: "Fundamental frequency and overtones"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/73458048-e511-42ce-837e-f9f5bd2fe91f.mp4"
+    - custom:
+        title: "Intensity and Loudness of sound"
+        desc: "Intensity and Loudness of sound"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6bde841e-a734-498b-8046-135ba6e4ad72.mp4"
+    - custom:
+        title: "Vibrations of air column"
+        desc: "Vibrations of air column"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/166da8db-38d6-41f7-8d8b-c4cde9fb38aa.mp4"
+    - custom:
+        title: "Resonance air column apparatus"
+        desc: "Resonance air column apparatus"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/716ca345-a051-43b8-9bbe-e29f57dfe559.mp4"
+    - custom:
+        title: "Doppler effect, Part -1"
+        desc: "Doppler effect, Part -1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66b704b0-58c4-11f0-b994-cbf696ede6e0.mp4"
 ---
 
 

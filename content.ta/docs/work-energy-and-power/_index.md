@@ -2,6 +2,224 @@
 title: 'வேலை, ஆற்றல் மற்றும் திறன'
 weight: 4
 summary: "இந்த அலகு வேலையை விசை மற்றும் இடப்பெயர்ச்சியின் பெருக்குத்தொகையாகவும், ஆற்றலை வேலை செய்யும் திறனாகவும், திறனை வேலை செய்யும் வீதமாகவும் வரையறுத்து, இந்த மூன்று அடிப்படைக் கருத்துகளுக்கிடையேயான தொடர்புகளை நிறுவுகிறது. இது இயக்க ஆற்றல் மற்றும் நிலையாற்றல் போன்ற பல்வேறு வகையான ஆற்றல்கள், வேலை-ஆற்றல் தேற்றம், மற்றும் மாறாத விசைப் புலங்களில் இயந்திர ஆற்றல் அழிவின்மை விதி ஆகியவற்றை உள்ளடக்குகிறது. மேலும், மீள் மற்றும் மீளா மோதல்கள், சராசரி மற்றும் கணநேர திறனின் அடிப்படையில் திறன், மற்றும் அன்றாட வாழ்வில் திறமை மற்றும் ஆற்றல் மாற்றம் போன்ற நடைமுறைப் பயன்பாடுகளையும் இந்த அலகு விவாதிக்கிறது."
+references:
+  videos:
+    - custom:
+        title: "வேலை"
+        desc: "வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2073d19d61104c5aa8c77cd995c158e8.mp4"
+    - custom:
+        title: "வேலை"
+        desc: "வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6d673365272e4662963f14005627a63d.mp4"
+    - custom:
+        title: "வேலை"
+        desc: "வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ea14492479e94737bee70c34a0c8827f.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.1"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2c564da0-b77a-11ed-acf8-05b1930c3cd4.mp4"
+    - custom:
+        title: "வேலை - அறிமுகம் பகுதி 02"
+        desc: "வேலை - அறிமுகம் பகுதி 02"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db08db10-d47b-11ed-8dd6-638d0ba0b773.mp4"
+    - custom:
+        title: "வேலை - அறிமுகம்: பகுதி 01"
+        desc: "வேலை - அறிமுகம்: பகுதி 01"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66045ed0-f4af-11ed-a3bb-1929ab8d6a72.mp4"
+    - custom:
+        title: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        desc: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b59bdfe9f4004942a53df85b5c42fdd9.mp4"
+    - custom:
+        title: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        desc: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a7476416dae42ec9f26ea0b907a58b1.mp4"
+    - custom:
+        title: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        desc: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7fa7e238e604d87a6f2e640baa0a645.mp4"
+    - custom:
+        title: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        desc: "மாறா விசையால் செய்யப்பட்ட வேலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7eff5351e6174b93b1138e893d6d6fb6.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.4"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6d56c300-d478-11ed-88a4-4b9dd97182cb.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.3"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdfe8750-f193-11ed-bdea-e73b1f3f8384.mp4"
+    - custom:
+        title: "மாற்றமடையும் விசையால் செய்யப்பட்ட வெலை"
+        desc: "மாற்றமடையும் விசையால் செய்யப்பட்ட வெலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b2d07ff773b47e7b6c42732fd24e8ef.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.6"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.6"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/97a8be30-c96d-11ed-99a4-e9c8383abb2a.mp4"
+    - custom:
+        title: "வேலை, திறன், ஆற்றல் பகுதி 3"
+        desc: "வேலை, திறன், ஆற்றல் பகுதி 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/116cda60-1ccb-11ef-8de3-b7ba7a173046.mp4"
+    - custom:
+        title: "வேலை- இயக்க ஆற்றல் தேற்றம்"
+        desc: "வேலை- இயக்க ஆற்றல் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7cacecdd09654a60bb5f3d48e3d8cf53.mp4"
+    - custom:
+        title: "வேலை- இயக்க ஆற்றல் தேற்றம்"
+        desc: "வேலை- இயக்க ஆற்றல் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b66e34ea039b48cfaf4ce8b078d67a94.mp4"
+    - custom:
+        title: "வேலை- இயக்க ஆற்றல் தேற்றம்"
+        desc: "வேலை- இயக்க ஆற்றல் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/876f82db6c1749b8a44bb52208798a7c.mp4"
+    - custom:
+        title: "வேலை - இயக்க ஆற்றல் தேற்றம்: பகுதி 1"
+        desc: "வேலை - இயக்க ஆற்றல் தேற்றம்: பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a78e1970-eb42-11ed-8291-9d3eb9c1d922.mp4"
+    - custom:
+        title: "வேலை - இயக்க ஆற்றல் தேற்றம் பகுதி 2 (M-Work, Energy and Power 10)"
+        desc: "வேலை - இயக்க ஆற்றல் தேற்றம் பகுதி 2 (M-Work, Energy and Power 10)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/623ad620-1b2f-11ee-99d9-3f517169bd05.mp4"
+    - custom:
+        title: "நிலை ஆற்றல்"
+        desc: "நிலை ஆற்றல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a56552f89c4e49e3ac5b3390cfe54063.mp4"
+    - custom:
+        title: "நிலை ஆற்றல்"
+        desc: "நிலை ஆற்றல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e8bbb78f923447098b6c051ffb3f5501.mp4"
+    - custom:
+        title: "நிலை ஆற்றல்"
+        desc: "நிலை ஆற்றல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f4f2a9d5ff54ee48ec0de527f79e2db.mp4"
+    - custom:
+        title: "நிலை ஆற்றல் பகுதி – 1"
+        desc: "நிலை ஆற்றல் பகுதி – 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c621c30-ed9f-11ed-bd37-b73857a43d75.mp4"
+    - custom:
+        title: "நிலை ஆற்றல்"
+        desc: "நிலை ஆற்றல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b9c86525-b94f-472f-a867-04747db15686.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.8"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.8"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bbf608f0-f3e4-11ed-b417-57aa44c8708c.mp4"
+    - custom:
+        title: "மீட்சி நிலையாற்றல்"
+        desc: "மீட்சி நிலையாற்றல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d982a57b079e43c2b89b64647e02ab06.mp4"
+    - custom:
+        title: "சுருள்வில் விசையினால் செய்யப்பட்ட வேலை - கணக்கு"
+        desc: "சுருள்வில் விசையினால் செய்யப்பட்ட வேலை - கணக்கு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3843b2c0-2074-11ee-996b-93654b392f66.mp4"
+    - custom:
+        title: "நிலை ஆற்றல் - பகுதி 2 (M-Work,Energy&Power 13)"
+        desc: "நிலை ஆற்றல் - பகுதி 2 (M-Work,Energy&Power 13)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74fa7090-837b-11ee-a55b-2f2e37621238.mp4"
+    - custom:
+        title: "ஆற்றல் மாற்றா மற்றும் ஆற்றல் மாற்றும் விசைகள்"
+        desc: "ஆற்றல் மாற்றா மற்றும் ஆற்றல் மாற்றும் விசைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61af7e96956f436097daace453277c6a.mp4"
+    - custom:
+        title: "ஆற்றல் மாற்றா மற்றும் ஆற்றல் மாற்றும் விசைகள்"
+        desc: "ஆற்றல் மாற்றா மற்றும் ஆற்றல் மாற்றும் விசைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/68c9c7a06ee3448da5692c8aaa087d2e.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.11"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் - எடுத்துக்காட்டு 4.11"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ccdf6ea0-029d-11ee-b4fb-a1b8dbae3633.mp4"
+    - custom:
+        title: "ஆற்றல் மாற்றா மற்றும் ஆற்றல் மாற்றும் விசைகள்"
+        desc: "ஆற்றல் மாற்றா மற்றும் ஆற்றல் மாற்றும் விசைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9860c3e5-e587-497a-85fb-39e1ff045cb2.mp4"
+    - custom:
+        title: "ஆற்றல் மாறா விதி"
+        desc: "ஆற்றல் மாறா விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54db1d7dbd24472cb84cc1eaaf62a79a.mp4"
+    - custom:
+        title: "ஆற்றல் மாறா விதி"
+        desc: "ஆற்றல் மாறா விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a2af9de027da40b0b4bcada6d3beb5ca.mp4"
+    - custom:
+        title: "வேலை, ஆற்றல் மற்றும் திறன் எடுத்துக்காட்டு 4.14"
+        desc: "வேலை, ஆற்றல் மற்றும் திறன் எடுத்துக்காட்டு 4.14"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/28a94f30-e340-11ed-8a25-c15df8b1a98b.mp4"
+    - custom:
+        title: "ஆற்றல் மாறா விதி மற்றும் நியூட்டனின் விதிகள் - கணக்கு"
+        desc: "ஆற்றல் மாறா விதி மற்றும் நியூட்டனின் விதிகள் - கணக்கு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7cbe5cb0-f000-11ed-b27f-39cb03134b02.mp4"
+    - custom:
+        title: "ஆற்றல் மாறா விதி"
+        desc: "ஆற்றல் மாறா விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/059aaacf-5f1a-41c5-83a1-a08235392570.mp4"
+    - custom:
+        title: "செங்குத்து வட்ட இயக்கம்"
+        desc: "செங்குத்து வட்ட இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d054035-9ff6-4bcd-be45-ffa1c251c57d.mp4"
+    - custom:
+        title: "திறனின் வரையறை"
+        desc: "திறனின் வரையறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/194f01d8-09a4-414d-b15e-8d25a2732500.mp4"
+    - custom:
+        title: "திறனின் அலகு"
+        desc: "திறனின் அலகு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/374074ed-a24e-4c83-b89d-00a395f8b3b9.mp4"
+    - custom:
+        title: "திறன் மற்றும் திசைவேகத்தின் தொடர்பு"
+        desc: "திறன் மற்றும் திசைவேகத்தின் தொடர்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eddba991-f191-4457-8236-6e4986d723b1.mp4"
+    - custom:
+        title: "மோதல்களின் வகைகள்"
+        desc: "மோதல்களின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21708a54806d404992c5819c2002eb8d.mp4"
+    - custom:
+        title: "மோதல்களின் வகைகள்"
+        desc: "மோதல்களின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b5fa76164f8419f9c1a02dbb0221af2.mp4"
+    - custom:
+        title: "மோதல்கள் (M-Work,Energy&Power 20)"
+        desc: "மோதல்கள் (M-Work,Energy&Power 20)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/97857c20-5ec5-11ee-9e94-3dbe1e434e23.mp4"
+    - custom:
+        title: "வேலை, திறன், ஆற்றல் பகுதி 9"
+        desc: "வேலை, திறன், ஆற்றல் பகுதி 9"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f4582a90-6f6a-11ef-a2d9-63e9316dc0dc.mp4"
+    - custom:
+        title: "மோதல்களின் வகைகள்"
+        desc: "மோதல்களின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c39da251-9f69-4f8f-83ab-4a8646a2274c.mp4"
+    - custom:
+        title: "ஒரு பரிமாண மீட்சி மோதல்"
+        desc: "ஒரு பரிமாண மீட்சி மோதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9ed0b2c-275e-4a85-9b48-cbef6222c6db.mp4"
+    - custom:
+        title: "முழுமீட்சியற்ற மோதல்"
+        desc: "முழுமீட்சியற்ற மோதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/41ae0f483ba844b09a59e2766fde124d.mp4"
+    - custom:
+        title: "முழுமீட்சியற்ற மோதல்"
+        desc: "முழுமீட்சியற்ற மோதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb9167a06e7f42dd9dbcadf6f1d830e4.mp4"
+    - custom:
+        title: "முழு மீட்சியற்ற மோதல்"
+        desc: "முழு மீட்சியற்ற மோதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/118ed440-e32d-11ed-8ab8-8d63e5d45ee2.m4v"
+    - custom:
+        title: "முழுமீட்சியற்ற மோதல்"
+        desc: "முழுமீட்சியற்ற மோதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f052cd7-94e5-4e06-8322-d65888d059b8.mp4"
+    - custom:
+        title: "மீட்சியளிப்புக்குணகம்"
+        desc: "மீட்சியளிப்புக்குணகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7b91a6aad6a8446e86753473dc12230c.mp4"
+    - custom:
+        title: "மீட்சியளிப்புக்குணகம்"
+        desc: "மீட்சியளிப்புக்குணகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7d9a2ba76004b278c1c9820a9e87306.mp4"
 ---
 
 # அலகு 4

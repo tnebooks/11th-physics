@@ -4,6 +4,204 @@ categories:
     - nature-of-physical-world-and-measurement
 weight: 1
 summary: "இந்த அலகு இயற்பியலின் அடிப்படைக் கருத்துகளை அறிமுகப்படுத்துகிறது, இயற்பியல் அளவுகள் அடிப்படை மற்றும் வழிப்பெறு அளவுகள் என எவ்வாறு வகைப்படுத்தப்படுகின்றன என்பதையும், இயற்கை உலகத்தைப் புரிந்துகொள்வதில் அளவீடு மற்றும் அலகுகளின் முக்கியத்துவத்தையும் வலியுறுத்துகிறது. இது அனைத்துலக முறை அலகுகள் (SI), பரிமாணப் பகுப்பாய்வு, மற்றும் அறிவியல் அளவீடுகளில் நுட்பம் மற்றும் துல்லியத்தின் முக்கியத்துவம் ஆகியவற்றைப் பற்றி விவாதிக்கிறது. மேலும், அணுக்களின் நுண்ணுலகம் முதல் பிரபஞ்சத்தின் பரந்துவிரிந்த இடம் வரையிலான இயற்கை நிகழ்வுகளை விளக்குவதில் இயற்பியலின் பங்கையும் இந்த அலகு எடுத்துக்காட்டுகிறது."
+references:
+  videos:
+    - custom:
+        title: "அறிவியல் முறையின் படிகள்"
+        desc: "அறிவியல் முறையின் படிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3f0d6b9b-55a9-4edf-a39f-84a23cf475b8.mp4"
+    - custom:
+        title: "இயற்பியலின் பிரிவுகளை அறிதல்"
+        desc: "இயற்பியலின் பிரிவுகளை அறிதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f946f983-4463-4fe1-bda2-64e067bd5e17.mp4"
+    - custom:
+        title: "தொழில் நுட்பம் மற்றும் சமுதாயத்துடன் இயற்பியலின் தொடர்பு"
+        desc: "தொழில் நுட்பம் மற்றும் சமுதாயத்துடன் இயற்பியலின் தொடர்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63066cfa-9f30-43cf-b209-65c9b6f32989.mp4"
+    - custom:
+        title: "அடிப்படை அளவுகளின் அளவீட்டியல் பகுதி - 2"
+        desc: "அடிப்படை அளவுகளின் அளவீட்டியல் பகுதி - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f55643c0-095b-11ef-ad89-530b5f6939d0.mp4"
+    - custom:
+        title: "கோண அலகுகள்"
+        desc: "கோண அலகுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/840800c0-393d-11ef-925c-49ed01b2d8d2.mp4"
+    - custom:
+        title: "வெர்னியர் அளவி"
+        desc: "வெர்னியர் அளவி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/806e2260-ec34-11ee-84d0-d9e80282893d.mp4"
+    - custom:
+        title: "திருகு அளவி - II (JEE Mains PYQs)"
+        desc: "திருகு அளவி - II (JEE Mains PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/766a8500-f9a0-11ee-9f39-91a48efae5bd.mp4"
+    - custom:
+        title: "திருகு அளவி - I"
+        desc: "திருகு அளவி - I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a1487cb0-fcb0-11ee-b6a2-df55ca5de325.mp4"
+    - custom:
+        title: "திருகு அளவி மற்றும் வெர்னியர் அளவுகோலை பயன்படுத்தி நீளத்தை அளவிடுதல்"
+        desc: "திருகு அளவி மற்றும் வெர்னியர் அளவுகோலை பயன்படுத்தி நீளத்தை அளவிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c1f0990-39d8-11ef-8e65-37987397c2f4.mp4"
+    - custom:
+        title: "திருகு அளவி மற்றும் வெர்னியர் அளவுகோலை பயன்படுத்தி நீளத்தை அளவிடுதல்"
+        desc: "திருகு அளவி மற்றும் வெர்னியர் அளவுகோலை பயன்படுத்தி நீளத்தை அளவிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdee4490-4015-11ef-8133-0f1c73de7015.mp4"
+    - custom:
+        title: "திருகு அளவி மற்றும் வெர்னியர் அளவுகோலை பயன்படுத்தி நீளத்தை அளவிடுதல்"
+        desc: "திருகு அளவி மற்றும் வெர்னியர் அளவுகோலை பயன்படுத்தி நீளத்தை அளவிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53ba8ac0-4502-11ef-a800-77746dae9092.mp4"
+    - custom:
+        title: "திருகு அளவி, Part - 2"
+        desc: "திருகு அளவி, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36665360-4c13-11ef-bf27-6dcd7842f263.mp4"
+    - custom:
+        title: "வெர்னியர் அளவுகோல், Part - 3"
+        desc: "வெர்னியர் அளவுகோல், Part - 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b4a5d920-5948-11ef-8a25-b3d5358ec301.mp4"
+    - custom:
+        title: "இடமாறு தோற்ற முறை"
+        desc: "இடமாறு தோற்ற முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/084c8a20-1c2b-11ef-a340-c34bf5f24e25.mp4"
+    - custom:
+        title: "நீண்ட தொலைவுகளை அளவிடுதல்-ரேடார் துடிப்பு முறை"
+        desc: "நீண்ட தொலைவுகளை அளவிடுதல்-ரேடார் துடிப்பு முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d3e28394-9e56-4c73-b6cf-fbfcb49c8c82.mp4"
+    - custom:
+        title: "காலத்தை அளவிடுதல்"
+        desc: "காலத்தை அளவிடுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bb3fb180-cf58-11ef-8b8e-57982aa42c1f.mp4"
+    - custom:
+        title: "துல்லியத்தன்மையும் நுட்பமும்"
+        desc: "துல்லியத்தன்மையும் நுட்பமும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b6f5ee0-c9a7-11ee-9c53-ad45bff67581.mp4"
+    - custom:
+        title: "அளவீடு செய்தலில் பிழைகள்"
+        desc: "அளவீடு செய்தலில் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/94c8ea30-646e-11ef-8bbb-ddc379124624.mp4"
+    - custom:
+        title: "தனிப்பிழை"
+        desc: "தனிப்பிழை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27b9f1f219ce4766a217d81eee27f719.mp4"
+    - custom:
+        title: "தனிப்பிழை"
+        desc: "தனிப்பிழை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dbf74bbe5b9448e8965b4bf0bea7332a.mp4"
+    - custom:
+        title: "பிழை பகுப்பாய்வு"
+        desc: "பிழை பகுப்பாய்வு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4913c470-eb74-11ee-a90f-5987c00b70c7. Error analysis_480"
+    - custom:
+        title: "பிழை பகுப்பாய்வு"
+        desc: "பிழை பகுப்பாய்வு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/84aa0910-613d-11ef-b997-bf4e16405ade.mp4"
+    - custom:
+        title: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        desc: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4a269ca424145148ce46d27a08a9534.mp4"
+    - custom:
+        title: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        desc: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6f9b4d47a4fe48638ea815458a03a475.mp4"
+    - custom:
+        title: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        desc: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da498dc4520c4f8fb040231be5d70300.mp4"
+    - custom:
+        title: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        desc: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ff557e46239545a78c0379cbe67d09d0.mp4"
+    - custom:
+        title: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        desc: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f32bf7c991e848b0a7cbd323c0a343df.mp4"
+    - custom:
+        title: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        desc: "இரு அளவுகளின் கூடுதலில் ஏற்படும் பிழைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fcddb96caaeb48cfb8f96852dcdcfbce.mp4"
+    - custom:
+        title: "பிழைகளின் பரவுதல்"
+        desc: "பிழைகளின் பரவுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1d5b3a70-9b7d-11ef-ad92-893f15a853fe.mp4"
+    - custom:
+        title: "முக்கிய எண்ணுருக்கள் & முழுமைப்படுத்தலின் விதிகள்"
+        desc: "முக்கிய எண்ணுருக்கள் & முழுமைப்படுத்தலின் விதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1a170000-e904-11ee-a037-21e2b50471e1.mp4"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு - பகுதி 1"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு - பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/52e04660-6739-11ed-8aab-f37509b938bb.m4v"
+    - custom:
+        title: "பரிமாண வாய்ப்பாடுகள்"
+        desc: "பரிமாண வாய்ப்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14aab83b579e4c85bfdba1192c28278d.mp4"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு பகுதி 2"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9424b230-a2fa-11ed-8abc-8f60651a46d8.mp4"
+    - custom:
+        title: "இயற்பியல் அளவுகள் மற்றும் பரிமாணங்களின் பகுப்பாய்வு"
+        desc: "இயற்பியல் அளவுகள் மற்றும் பரிமாணங்களின் பகுப்பாய்வு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5a2e8fa0-e8f0-11ee-847c-5715bdbbb89c. Dimensional analysis part 1_480"
+    - custom:
+        title: "இயற்பியல் அளவுகள் மற்றும் பரிமாணங்களின் பகுப்பாய்வு"
+        desc: "இயற்பியல் அளவுகள் மற்றும் பரிமாணங்களின் பகுப்பாய்வு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d52e9e80-eb74-11ee-928e-39067dbca558. Dimensional analysis part 2_480"
+    - custom:
+        title: "இயற்பியல் அளவுகளின் பரிமாணங்கள்"
+        desc: "இயற்பியல் அளவுகளின் பரிமாணங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf798b20-3e0f-11ef-afc9-17e010fc15e9.mp4"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு, Part - 1"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு, Part - 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8994ae0-48e7-11f0-8a37-b135e1f35d28.mp4"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வின் பயன்பாடுகள்"
+        desc: "பரிமாணங்களின் பகுப்பாய்வின் பயன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2c0d59f0-673a-11ed-8427-935261189989.m4v"
+    - custom:
+        title: "இயற்பியல் அளவு ஒன்றை ஒரு அலகிடும் முறையிலிருந்து மற்றொரு அலகிடும் முறைக்கு மாற்றுதல் பகுதி 1"
+        desc: "இயற்பியல் அளவு ஒன்றை ஒரு அலகிடும் முறையிலிருந்து மற்றொரு அலகிடும் முறைக்கு மாற்றுதல் பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9c447690-673a-11ed-8427-935261189989.m4v"
+    - custom:
+        title: "இயற்பியல் அளவு ஒன்றை ஒரு அலகிடும் முறையிலிருந்து மற்றொரு அலகிடும் முறைக்கு மாற்றுதல் பகுதி 2"
+        desc: "இயற்பியல் அளவு ஒன்றை ஒரு அலகிடும் முறையிலிருந்து மற்றொரு அலகிடும் முறைக்கு மாற்றுதல் பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0171a5b0-673b-11ed-8427-935261189989.m4v"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு, Part - 2"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு, Part - 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/85469320-a418-11ef-862d-77c2fefb4df1.mp4"
+    - custom:
+        title: "பரிமாணங்களின் ஒருப்படித்தான நெறிமுறை"
+        desc: "பரிமாணங்களின் ஒருப்படித்தான நெறிமுறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/82b73d30-6743-11ed-8a5d-17e22fd79d86.mp4"
+    - custom:
+        title: "சமன்பாட்டை சோதித்தல்"
+        desc: "சமன்பாட்டை சோதித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d7a8b37e57a45b689fa28ad40b6f6b9.mp4"
+    - custom:
+        title: "சமன்பாட்டை சோதித்தல்"
+        desc: "சமன்பாட்டை சோதித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21089c74338c47c289f26f3932159574.mp4"
+    - custom:
+        title: "சமன்பாட்டை சோதித்தல்"
+        desc: "சமன்பாட்டை சோதித்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10961c91028c4be481df2782a005b5b5.mp4"
+    - custom:
+        title: "வெவ்வேறு இயற்பியல் அளவுகளுக்கிடையே உள்ள தொடர்பினைத் தரும் சமன்பாட்டினைப் பெறுதல்"
+        desc: "வெவ்வேறு இயற்பியல் அளவுகளுக்கிடையே உள்ள தொடர்பினைத் தரும் சமன்பாட்டினைப் பெறுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51d93d00-6741-11ed-8a5d-17e22fd79d86.m4v"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு கணக்குப்பகுதி 1"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு கணக்குப்பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/056db180-6746-11ed-8a5d-17e22fd79d86.MP4"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு கணக்குப்பகுதி 2"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு கணக்குப்பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d6276d0-6746-11ed-8a5d-17e22fd79d86.m4v"
+    - custom:
+        title: "பரிமாணங்களின் பகுப்பாய்வு, Part - 3"
+        desc: "பரிமாணங்களின் பகுப்பாய்வு, Part - 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66f16c60-5273-11f0-b9e7-572e27956d4c.mp4"
 ---
 
 **கற்றலின் நோக்கங்கள்:**

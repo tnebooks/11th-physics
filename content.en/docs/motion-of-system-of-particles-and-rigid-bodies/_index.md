@@ -4,6 +4,228 @@ categories:
     - motion-of-system-of-particles-and-rigid-bodies
 weight: 5
 summary: "This chapter extends the laws of motion to systems of particles and rigid bodies, introducing concepts such as center of mass, torque, and angular momentum to describe rotational motion. It covers the relationship between linear and angular quantities, the moment of inertia and its dependence on mass distribution, and the parallel and perpendicular axes theorems for calculating moments of inertia. The chapter also discusses the conservation of angular momentum, the dynamics of rolling motion, and the conditions for equilibrium of rigid bodies under the action of multiple forces."
+references:
+  videos:
+    - custom:
+        title: "Rigid body - Introduction(M-RIGID BODY INTRO 01)"
+        desc: "Rigid body - Introduction(M-RIGID BODY INTRO 01)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f827cb0-14b5-11ee-a6ae-63b4a379a650.mp4"
+    - custom:
+        title: "Centre of Mass-II"
+        desc: "Centre of Mass-II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b680c690-19c1-11ef-8c18-3db4182baac4.mp4"
+    - custom:
+        title: "Centre of Mass-I (Concepts)"
+        desc: "Centre of Mass-I (Concepts)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/399d5930-1a94-11ef-8c4d-0962099d4451.mp4"
+    - custom:
+        title: "Centre of Mass-I (Concepts)"
+        desc: "Centre of Mass-I (Concepts)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7c8e87a1-4876-48bd-9d20-043d50d3e731.mp4"
+    - custom:
+        title: "Centre of Mass of a Rigid Body - Part 2"
+        desc: "Centre of Mass of a Rigid Body - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1de4aec0-9d89-11ed-b4ef-493f34e0709b.mp4"
+    - custom:
+        title: "Centre of Mass of a Rigid Body – Part 1"
+        desc: "Centre of Mass of a Rigid Body – Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/788f22b0-9e42-11ed-8a68-b5a77dd69ae8.m4v"
+    - custom:
+        title: "Centre of Mass of Two Point Masses - Example 5.1"
+        desc: "Centre of Mass of Two Point Masses - Example 5.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8a298e10-9e43-11ed-a8b1-09514c460a48.m4v"
+    - custom:
+        title: "Centre of Mass Example 5.2"
+        desc: "Centre of Mass Example 5.2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2a93d9f0-b776-11ed-9aa2-4fa246b0eeda.mp4"
+    - custom:
+        title: "Centre of Mass of Two Point Masses"
+        desc: "Centre of Mass of Two Point Masses"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e2c5c7f0-e8e9-11ed-8112-032b0fccf200.mp4"
+    - custom:
+        title: "Centre of Mass of the Sun and Earth"
+        desc: "Centre of Mass of the Sun and Earth"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c00f85d0-f194-11ed-be28-992adebb81c9.mp4"
+    - custom:
+        title: "Centre of Mass Example 5.4"
+        desc: "Centre of Mass Example 5.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6114d5a0-b777-11ed-8148-4d151e56d03d.mp4"
+    - custom:
+        title: "Motion of Centre of Mass – Example 5.6"
+        desc: "Motion of Centre of Mass – Example 5.6"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f99f35e0-9d87-11ed-9442-23246b0af109.mp4"
+    - custom:
+        title: "Motion of centre of mass (M-Rigid body 08)"
+        desc: "Motion of centre of mass (M-Rigid body 08)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59d50030-8b75-11ee-bd08-c315226ad407.mp4"
+    - custom:
+        title: "Centre of Mass - Part III"
+        desc: "Centre of Mass - Part III"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/34da4a50-1a7d-11ef-914f-013b74345465.mp4"
+    - custom:
+        title: "Centre of Mass-IV (PYQs)"
+        desc: "Centre of Mass-IV (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/976553f0-1f36-11ef-8f36-6f479f118ec8.mp4"
+    - custom:
+        title: "TORQUE"
+        desc: "TORQUE"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f71a8fd1aff547fbbd3d962ccbdaea2c.mp4"
+    - custom:
+        title: "Torque – Example 5.9"
+        desc: "Torque – Example 5.9"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/55f25a30-9fd5-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "Torque – Example 5.7"
+        desc: "Torque – Example 5.7"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/609e6890-a3ac-11ed-939f-45e962aa8985.mp4"
+    - custom:
+        title: "Torque – Part II (PYQs)"
+        desc: "Torque – Part II (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8d8ded50-2a4a-11ef-8168-e968deb646ac.mp4"
+    - custom:
+        title: "Torque – Part I"
+        desc: "Torque – Part I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1844afd0-4a92-11ef-a653-351e74a3ea54.mp4"
+    - custom:
+        title: "Torque"
+        desc: "Torque"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12d30d50-68c9-11ed-9967-8123bb17c88b.mP4"
+    - custom:
+        title: "Centre of Gravity"
+        desc: "Centre of Gravity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f46ee70-68cb-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Torque acting on simple pendulum"
+        desc: "Torque acting on simple pendulum"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc89cee0-9fd4-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "Torque about an axis"
+        desc: "Torque about an axis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e98d5a80-3ac8-11ef-ae6f-db568b6e94f8.mp4"
+    - custom:
+        title: "ANGULAR MOMENTUM - PYQs"
+        desc: "ANGULAR MOMENTUM - PYQs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99a03980-4fee-11ef-8723-0de52cc98006.mp4"
+    - custom:
+        title: "Torque, Angular Momentum and Angular Velocity"
+        desc: "Torque, Angular Momentum and Angular Velocity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8706d0bb-b194-4085-ac42-38818dc43b21.mp4"
+    - custom:
+        title: "EQUILIBRIUM OF RIGID BODIES"
+        desc: "EQUILIBRIUM OF RIGID BODIES"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/20cd6dbb859d4d37bb57f17ad948f779.mp4"
+    - custom:
+        title: "Equilibrium of Rigid Bodies - Part 1"
+        desc: "Equilibrium of Rigid Bodies - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2dc2a450-b779-11ed-8148-4d151e56d03d.mp4"
+    - custom:
+        title: "Equilibrium of Rigid Bodies - Part 3"
+        desc: "Equilibrium of Rigid Bodies - Part 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/904bb2c0-f193-11ed-bdea-e73b1f3f8384.mp4"
+    - custom:
+        title: "திண்மப் பொருட்களின் சமநிலை - கணக்கு (M- Rigid Body 18)"
+        desc: "திண்மப் பொருட்களின் சமநிலை - கணக்கு (M- Rigid Body 18)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbfeb360-1819-11ee-8249-a76d0852874d.mp4"
+    - custom:
+        title: "Types of Equilibrium Example 5.12"
+        desc: "Types of Equilibrium Example 5.12"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3aacbe0-e045-11ed-bd7d-7ba71cca2c82.mp4"
+    - custom:
+        title: "Types of Equilibrium - Example"
+        desc: "Types of Equilibrium - Example"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4931b9a0-0149-11ee-bd11-6754cae9c25f.mp4"
+    - custom:
+        title: "TYPES OF EQUILIBRIUM (M-RIGID BODY 19)"
+        desc: "TYPES OF EQUILIBRIUM (M-RIGID BODY 19)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d084d020-1b2c-11ee-826a-e34c76e62324.mp4"
+    - custom:
+        title: "Couple & Principle of Moments"
+        desc: "Couple & Principle of Moments"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fa7c12b0-0ba5-11f0-b345-db2b93740e05.mp4"
+    - custom:
+        title: "Principle of Moments"
+        desc: "Principle of Moments"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e1892518-4c26-403d-bcb5-f79a866cf276.mp4"
+    - custom:
+        title: "Bending of a cyclist on a horizontal turn (M- Rigid Body 23)"
+        desc: "Bending of a cyclist on a horizontal turn (M- Rigid Body 23)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5bde3690-181a-11ee-8249-a76d0852874d.mp4"
+    - custom:
+        title: "Bending of a cyclist on a horizontal turn – Example 5.13(M- Rigid Body 24)"
+        desc: "Bending of a cyclist on a horizontal turn – Example 5.13(M- Rigid Body 24)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c5bf200-181b-11ee-8c0d-39b27db6aea7.mp4"
+    - custom:
+        title: "Moment of Inertia : PYQs - Part I"
+        desc: "Moment of Inertia : PYQs - Part I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d724c130-39ec-11ef-be39-95651ad390f5.mp4"
+    - custom:
+        title: "Moment of Inertia – Part I"
+        desc: "Moment of Inertia – Part I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/999012f0-3dd1-11ef-bed3-df4e01f32cf3.mp4"
+    - custom:
+        title: "Moment of Inertia : PYQs - Part II"
+        desc: "Moment of Inertia : PYQs - Part II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c38d0c0-4a94-11ef-b906-b56e236c5e74.mp4"
+    - custom:
+        title: "Moment of Inertia, Part 1"
+        desc: "Moment of Inertia, Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/03f781e2-3db4-402d-8df6-dba114a9d63e.mp4"
+    - custom:
+        title: "Moment of Inertia, Part 2"
+        desc: "Moment of Inertia, Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59e7f8f8-4f03-4538-8659-be7747977062.mp4"
+    - custom:
+        title: "Moment of Inertia of a Uniform Rod"
+        desc: "Moment of Inertia of a Uniform Rod"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/666e2670-32bc-11ef-9ee5-cb3190206083.mp4"
+    - custom:
+        title: "Moment of Inertia of a Uniform Ring"
+        desc: "Moment of Inertia of a Uniform Ring"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/555a7740-32bb-11ef-ad7f-199bcfa6e07f.mp4"
+    - custom:
+        title: "Moment of Inertia of a Uniform Disc"
+        desc: "Moment of Inertia of a Uniform Disc"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59bb4c70-32d3-11ef-a6d7-3b1a439e8c5b.mp4"
+    - custom:
+        title: "RADIUS OF GYRATION"
+        desc: "RADIUS OF GYRATION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7ad06940-4043-11ef-9c20-bdf8ee215d64.mp4"
+    - custom:
+        title: "Theorems of Moment of Inertia"
+        desc: "Theorems of Moment of Inertia"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f02966f0-33bf-11ef-9933-b5e7b05f83d0.mp4"
+    - custom:
+        title: "Torque - Origin independent (M-Rigid Body 20)"
+        desc: "Torque - Origin independent (M-Rigid Body 20)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ef4617d0-6d7a-11ee-bb5f-bf1495e9bb26.mp4"
+    - custom:
+        title: "Effect of Torque on Rigid Bodies"
+        desc: "Effect of Torque on Rigid Bodies"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/037fa14c-92ed-42fe-a748-8482aa3bb259.mp4"
+    - custom:
+        title: "Kinetic Energy in Rotational Motion PYQs"
+        desc: "Kinetic Energy in Rotational Motion PYQs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3725afd0-4b23-11ef-b675-ff80a4c49c99.mp4"
+    - custom:
+        title: "Work, Energy and Power in Rotation"
+        desc: "Work, Energy and Power in Rotation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c072e290-4b31-11ef-8b62-f198a03c7ec6.mp4"
+    - custom:
+        title: "Comparison of Translational and Rotational Quantities"
+        desc: "Comparison of Translational and Rotational Quantities"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3eefab1-99c7-4ef5-b621-eac6bd5d06b8.mp4"
+    - custom:
+        title: "Slipping & Sliding"
+        desc: "Slipping & Sliding"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3cb0770f-4ff8-44e2-8607-dc7bfa0375c4.mp4"
+    - custom:
+        title: "Kinetic Energy in Pure Rolling"
+        desc: "Kinetic Energy in Pure Rolling"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67652dfd-b69d-4200-9a60-d0ada4e75e2d.mp4"
+    - custom:
+        title: "Rolling on Inclined Plane"
+        desc: "Rolling on Inclined Plane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/222a34bf-8bb7-42ef-8bfd-8236bce292c2.mp4"
 ---
 
 

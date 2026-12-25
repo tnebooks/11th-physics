@@ -4,6 +4,92 @@ categories:
     - properties-of-matter
 weight: 7
 summary: "This chapter deals with the physical properties of matter, focusing on elasticity, viscosity, surface tension, and fluid mechanics, which determine how materials respond to external forces. It covers concepts such as stress and strain, Hooke's law, and elastic moduli, along with the behavior of fluids through Pascal's law, buoyancy, and streamline flow. The chapter also discusses surface tension, capillary action, and viscous drag, providing a comprehensive understanding of solids and fluids in everyday applications."
+references:
+  videos:
+    - custom:
+        title: "Microscopic understanding of various states of matter"
+        desc: "Microscopic understanding of various states of matter"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aaceee74-fa0f-4ff1-9129-f2aaa6e84c44.mp4"
+    - custom:
+        title: "Elastic behaviour of materials & Hooke's law and its experimental verification"
+        desc: "Elastic behaviour of materials & Hooke's law and its experimental verification"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40752029-7435-494c-b486-72d813fff9f9.mp4"
+    - custom:
+        title: "Stress and Strain"
+        desc: "Stress and Strain"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67178dd0-8566-11ef-9c19-b5ef90a4640d.mp4"
+    - custom:
+        title: "Young modulus, Bulk modulus & Rigidity modulus"
+        desc: "Young modulus, Bulk modulus & Rigidity modulus"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5fece3ee-33b1-4a6d-b297-03c47c9a4b31.mp4"
+    - custom:
+        title: "Poisson’s Ratio"
+        desc: "Poisson’s Ratio"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b8b3cb90-6612-11ef-a9ea-d1ef0c830493.mp4"
+    - custom:
+        title: "Poisson’s Ratio"
+        desc: "Poisson’s Ratio"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d05c47e0-c139-11ef-b0ea-f7b28df20499.mp4"
+    - custom:
+        title: "Pressure and density of a fluid & fluid column at rest"
+        desc: "Pressure and density of a fluid & fluid column at rest"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/433e5b84-d695-4e81-be6f-4250138c3a4e.mp4"
+    - custom:
+        title: "Pascal’s law and its application"
+        desc: "Pascal’s law and its application"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/55f75f10-37ec-11f0-9e4c-93a42a92c340.mp4"
+    - custom:
+        title: "Buoyancy and Archimedes Principle"
+        desc: "Buoyancy and Archimedes Principle"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/07d0e9d0-6246-11f0-a2f8-cf84b9cb12b3.mp4"
+    - custom:
+        title: "Terminal velocity"
+        desc: "Terminal velocity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/08bea9a0-57dc-11f0-90c8-659a39baabba.mp4"
+    - custom:
+        title: "Stokes law and its applications"
+        desc: "Stokes law and its applications"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12b13fe7-5f34-459d-a670-671c6d437da7.mp4"
+    - custom:
+        title: "Poiseuille's equation"
+        desc: "Poiseuille's equation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb805ffc-c6b6-4208-b782-b1c5ab87866d.mp4"
+    - custom:
+        title: "Viscosity and its application"
+        desc: "Viscosity and its application"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/56d6bdd4-c9b6-4f33-8da4-d5e814fdb1c6.mp4"
+    - custom:
+        title: "INTERMOLECULAR FORCES"
+        desc: "INTERMOLECULAR FORCES"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a3f6d470-bfab-11ef-bab6-177fbafd136b.mp4"
+    - custom:
+        title: "Factors affecting the surface tension of a liquid"
+        desc: "Factors affecting the surface tension of a liquid"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5b059715-b27e-41ed-80ca-6bc61285c2b5.mp4"
+    - custom:
+        title: "Surface tension and surface energy"
+        desc: "Surface tension and surface energy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/30292baa-0c02-412c-beea-038dd297980c.mp4"
+    - custom:
+        title: "ANGLE OF CONTACT"
+        desc: "ANGLE OF CONTACT"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cd3d70d0-2443-11f0-b44f-b9b096e9bc13.mp4"
+    - custom:
+        title: "EXCESS PRESSURE INSIDE A LIQUID DROP, A SOAP BUBBLE AND AN AIR BUBBLE"
+        desc: "EXCESS PRESSURE INSIDE A LIQUID DROP, A SOAP BUBBLE AND AN AIR BUBBLE"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/149ed4e8-c528-4217-b1e8-f5249fbd5c40.mp4"
+    - custom:
+        title: "CAPILLARITY"
+        desc: "CAPILLARITY"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2fc7c358-1770-4a6b-9680-6f303b45b7ff.mp4"
+    - custom:
+        title: "SURFACE TENSION BY CAPILLARY RISE METHOD"
+        desc: "SURFACE TENSION BY CAPILLARY RISE METHOD"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad4edcbd-e86b-4503-a3ea-53943688b82e.mp4"
+    - custom:
+        title: "Applications of Bernoulli’s theorem"
+        desc: "Applications of Bernoulli’s theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b03c927b-e57e-4be1-a746-4df0b35c45fe.mp4"
 ---
 
 

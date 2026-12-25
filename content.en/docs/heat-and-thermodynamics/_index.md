@@ -4,6 +4,108 @@ categories:
     - heat-and-thermodynamics
 weight: 8
 summary: "This chapter introduces the fundamental concepts of heat, temperature, and the laws of thermodynamics, explaining how thermal energy is transferred and transformed between systems. It covers the zeroth, first, and second laws of thermodynamics, along with concepts such as internal energy, work done by gases, entropy, and heat engines. The chapter also discusses thermal expansion, specific heat capacity, latent heat, and the different modes of heat transfer—conduction, convection, and radiation."
+references:
+  videos:
+    - custom:
+        title: "Meaning of Heat & Temperature"
+        desc: "Meaning of Heat & Temperature"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b909bd0-6244-11f0-8200-1358d423ccf3.mp4"
+    - custom:
+        title: "Meaning of work"
+        desc: "Meaning of work"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d5e46e60-7f64-11f0-b70a-c349e84a5470.mp4"
+    - custom:
+        title: "Boyle’s law, Charles’ law and ideal gas law"
+        desc: "Boyle’s law, Charles’ law and ideal gas law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2166f57d-92c2-4b76-afda-3454bd0f6d2c.mp4"
+    - custom:
+        title: "Heat Capacity and Specific Heat Capacity"
+        desc: "Heat Capacity and Specific Heat Capacity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cda1675f-9111-48c2-b42f-3a7bdfa53a2b.mp4"
+    - custom:
+        title: "Thermal expansion of Solids, Liquids & Gases"
+        desc: "Thermal expansion of Solids, Liquids & Gases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a14a471d-2cc8-4a93-94fb-04d171d574e5.mp4"
+    - custom:
+        title: "ANOMALOUS EXPANSION OF WATER"
+        desc: "ANOMALOUS EXPANSION OF WATER"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ffb6ad0-3a0d-11f0-bb84-db4a9580ec33.mp4"
+    - custom:
+        title: "Change of state, Latent heat capacity & Temperature versus heat for water"
+        desc: "Change of state, Latent heat capacity & Temperature versus heat for water"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cf4463d0-598a-11f0-b722-b7a4f25998d1.mp4"
+    - custom:
+        title: "Triple Point"
+        desc: "Triple Point"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/34fb2102-8a32-4fbf-8ece-7cf19b0b825e.mp4"
+    - custom:
+        title: "Calorimetry (Thermodynamics – 17)"
+        desc: "Calorimetry (Thermodynamics – 17)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/323b7a70-5dfa-11ee-a541-4bb956286a71.mp4"
+    - custom:
+        title: "Heat Transfer"
+        desc: "Heat Transfer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9777c6b9-f107-4055-9001-e26c85bcb8fe.mp4"
+    - custom:
+        title: "Newton’s law of cooling"
+        desc: "Newton’s law of cooling"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/deb2131a-aecf-4975-b8e6-3889fe8c9a81.mp4"
+    - custom:
+        title: "Laws of Heat Transfer"
+        desc: "Laws of Heat Transfer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6971fdd7-49c6-4eaf-986a-993bbf28275d.mp4"
+    - custom:
+        title: "Classification of thermodynamic system"
+        desc: "Classification of thermodynamic system"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/57ded3a0-bcef-11ed-855d-c9a9fb3a0aa5.mp4"
+    - custom:
+        title: "Thermodynamic equilibrium"
+        desc: "Thermodynamic equilibrium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/57cc5fc0-db7d-11ed-b47b-91d60274b96c.mp4"
+    - custom:
+        title: "Thermodynamic variables"
+        desc: "Thermodynamic variables"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/af673080-dde8-11ed-b570-6781809d5e3e.mp4"
+    - custom:
+        title: "Zeroth law of thermodynamics"
+        desc: "Zeroth law of thermodynamics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eb78edd0-bcef-11ed-b580-3389d5ae5647.mp4"
+    - custom:
+        title: "Internal Energy"
+        desc: "Internal Energy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/147fab6f-fb0f-4e22-b483-8380d9ac2e50.mp4"
+    - custom:
+        title: "First Law of Thermodynamics & Limitations of First law of Thermodynamics"
+        desc: "First Law of Thermodynamics & Limitations of First law of Thermodynamics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eceda66e-17fd-4cb0-9aa3-cdf1e523d7bf.mp4"
+    - custom:
+        title: "Quasi-static process"
+        desc: "Quasi-static process"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a646d7a0-c58b-11ed-91f7-3bf3fe09b2a1.mp4"
+    - custom:
+        title: "Work done in volume changes"
+        desc: "Work done in volume changes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/565f6a20-bcf0-11ed-b580-3389d5ae5647.mp4"
+    - custom:
+        title: "PV Diagram (Thermodynamics -28)"
+        desc: "PV Diagram (Thermodynamics -28)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e0291850-19a2-11ee-a2a4-87024658e239.mp4"
+    - custom:
+        title: "Specific heat capacity of a gas"
+        desc: "Specific heat capacity of a gas"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e23a59c7-102b-49e2-bb5c-6541e8050b1b.mp4"
+    - custom:
+        title: "Meyer’s relation"
+        desc: "Meyer’s relation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/47f97b09-0528-4eac-96fb-43d8325e4bc1.mp4"
+    - custom:
+        title: "Reversible Process & Irreversible Process"
+        desc: "Reversible Process & Irreversible Process"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/09844c7a-59bc-4df9-ba48-8a51b8f2b03f.mp4"
+    - custom:
+        title: "ENTROPY AND SECOND LAW OF THERMODYNAMICS"
+        desc: "ENTROPY AND SECOND LAW OF THERMODYNAMICS"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54efd160-2d74-4e72-a69c-827a6a4fb728.mp4"
 ---
 
 

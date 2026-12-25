@@ -4,6 +4,156 @@ categories:
     - laws-of-motion
 weight: 3
 summary: "This chapter explains Newton's three laws of motion, which describe the relationship between the forces acting on a body and its resulting motion, forming the cornerstone of classical mechanics. It covers the concept of inertia, the mathematical formulation of force as the product of mass and acceleration, and the principle of action-reaction pairs in interacting bodies. The chapter also discusses practical applications such as friction, impulse, and the conservation of linear momentum in isolated systems."
+references:
+  videos:
+    - custom:
+        title: "Introduction to Newton's Laws"
+        desc: "Introduction to Newton's Laws"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fcac6450-7ba5-11ed-add0-a9b7709c46ce.mp4"
+    - custom:
+        title: "Laws of motion Part 1"
+        desc: "Laws of motion Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4100fca0-0b8e-11ef-9ccf-537da427a99c.mp4"
+    - custom:
+        title: "Newton's First Law"
+        desc: "Newton's First Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/91c9e2d0-7ba9-11ed-add0-a9b7709c46ce.mp4"
+    - custom:
+        title: "Laws of Motion Part 2"
+        desc: "Laws of Motion Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fd4bf930-174d-11ef-b6f2-23aaa742d981.mp4"
+    - custom:
+        title: "Newton’s Second Law"
+        desc: "Newton’s Second Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/60c4f620-9d87-11ed-b4ef-493f34e0709b.mp4"
+    - custom:
+        title: "Laws of Motion Part 3"
+        desc: "Laws of Motion Part 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7251f670-287a-11ef-8642-3f32472fe732.mp4"
+    - custom:
+        title: "Newton’s third law"
+        desc: "Newton’s third law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7dc36dd0-6b9e-4248-b229-a3d44bfd8e2a.mp4"
+    - custom:
+        title: "Discussion on Newton's Laws"
+        desc: "Discussion on Newton's Laws"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8e257730-d6ec-11ee-bb04-b1ac583a2274.mp4"
+    - custom:
+        title: "Free Body Diagram - Example 3.1"
+        desc: "Free Body Diagram - Example 3.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/69679ce0-9fd2-11ed-8966-0dcb5843fe1f.mp4"
+    - custom:
+        title: "Free Body Diagram - Example 3.2"
+        desc: "Free Body Diagram - Example 3.2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8d23e30-9fd2-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "Free Body Diagram - Example 3.4"
+        desc: "Free Body Diagram - Example 3.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/642bc7a0-9fd3-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "Free Body Diagram - Example 3.7"
+        desc: "Free Body Diagram - Example 3.7"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dc466470-9fd3-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "Free Body Diagram -Example 3.12 Horse and cart (M-Newton’s law 09)"
+        desc: "Free Body Diagram -Example 3.12 Horse and cart (M-Newton’s law 09)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d1ff1630-31f8-11ee-8f6e-d38a53d4d07b.mp4"
+    - custom:
+        title: "Applications of Newton’s Law (Free body diagram)"
+        desc: "Applications of Newton’s Law (Free body diagram)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/687911a0-c4df-11ee-9594-2d889fff859d.mp4"
+    - custom:
+        title: "Particle Moving in an Inclined Plane"
+        desc: "Particle Moving in an Inclined Plane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e4850f50-c3f6-11ed-a8fc-a331d81e04d9.m4v"
+    - custom:
+        title: "Laws of Motion Part 4"
+        desc: "Laws of Motion Part 4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/457a9820-287d-11ef-8642-3f32472fe732.mp4"
+    - custom:
+        title: "Particle Moving in an Inclined Plane"
+        desc: "Particle Moving in an Inclined Plane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e1fb605a-63df-4a71-9b6b-d8f86d8fb452.mp4"
+    - custom:
+        title: "Applications of Newton's Law - Two bodies in contact on a horizontal surface"
+        desc: "Applications of Newton's Law - Two bodies in contact on a horizontal surface"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/263b26f0-1cd4-11ef-9366-03b86dee47dd.mp4"
+    - custom:
+        title: "Motion of Connected Bodies"
+        desc: "Motion of Connected Bodies"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/733db3b0-f3e4-11ed-85ba-bdc9c14f484a.mp4"
+    - custom:
+        title: "Laws of Motion Part 5"
+        desc: "Laws of Motion Part 5"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9ef4c030-11ce-11ef-a453-b78809089a7a.mp4"
+    - custom:
+        title: "LAMI’S THEOREM"
+        desc: "LAMI’S THEOREM"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27ac44d0-c907-11ef-908c-d716a2bfe20c.mp4"
+    - custom:
+        title: "Law Of Conservation of Total Linear Momentum"
+        desc: "Law Of Conservation of Total Linear Momentum"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6785f8f-593e-4a47-96df-0b098a442941.mp4"
+    - custom:
+        title: "Impulse"
+        desc: "Impulse"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cd7ef849-a81a-493d-81ef-46639d9147f9.mp4"
+    - custom:
+        title: "Laws of Motion Part 7"
+        desc: "Laws of Motion Part 7"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cab465b0-0dd5-11ef-a4b3-3dda23f3c70d.mp4"
+    - custom:
+        title: "Friction - Example 3.17"
+        desc: "Friction - Example 3.17"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f1101a0-f194-11ed-bdea-e73b1f3f8384.mp4"
+    - custom:
+        title: "Coefficient of Kinetic Friction - Example 3.20"
+        desc: "Coefficient of Kinetic Friction - Example 3.20"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f05b2be0-b981-11ed-bd05-b36e1e2fff54.m4v"
+    - custom:
+        title: "STATIC FRICTION AND KINETIC FRICTION"
+        desc: "STATIC FRICTION AND KINETIC FRICTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d2f34f70-3d59-11f0-ae10-0171aa99b29c.mp4"
+    - custom:
+        title: "To Move an Object - Push or Pull? Which is easier? - Explanation"
+        desc: "To Move an Object - Push or Pull? Which is easier? - Explanation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eca60940-9d8c-11ed-9442-23246b0af109.mp4"
+    - custom:
+        title: "Angle of Friction"
+        desc: "Angle of Friction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/02737cf0-f001-11ed-8454-1b9502ac0f36.mp4"
+    - custom:
+        title: "Angle of Repose"
+        desc: "Angle of Repose"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8956d080-b778-11ed-acf8-05b1930c3cd4.mp4"
+    - custom:
+        title: "ROLLING FRICTION"
+        desc: "ROLLING FRICTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a1b9b800-cf49-11ef-93ec-5979624d51d8.mp4"
+    - custom:
+        title: "Methods to reduce friction"
+        desc: "Methods to reduce friction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f677a468-7c6f-4864-b4f5-8750e1df4c79.mp4"
+    - custom:
+        title: "Frictional force in the motion of a bicycle"
+        desc: "Frictional force in the motion of a bicycle"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0fb9b22b-7d59-47ba-8c2f-c63535875cfc.mp4"
+    - custom:
+        title: "Centripetal force"
+        desc: "Centripetal force"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f3bc9039-a5ac-4556-bb65-9ca94cc32148.mp4"
+    - custom:
+        title: "Dynamics of Circular Motion"
+        desc: "Dynamics of Circular Motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/238d2890-edae-11ee-84f2-6b2c7edc24d0.mp4"
+    - custom:
+        title: "Banking of tracks"
+        desc: "Banking of tracks"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/684f40e2-daca-4609-861b-4c4cb7e4380f.mp4"
+    - custom:
+        title: "centrifugal force (M-Newton’s law 11)"
+        desc: "centrifugal force (M-Newton’s law 11)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b1506560-5df9-11ee-be48-bd7c9716a58d.mp4"
 ---
 
 **UNIT 3**

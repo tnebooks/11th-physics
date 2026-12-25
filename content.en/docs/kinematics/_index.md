@@ -4,6 +4,324 @@ categories:
     - kinematics
 weight: 2
 summary: "This chapter deals with the motion of objects without considering the forces that cause them, focusing on parameters like displacement, velocity, and acceleration. It covers concepts such as uniform and non-uniform motion, equations of motion for uniformly accelerated bodies, and graphical methods to analyze motion. The chapter also introduces motion in two dimensions, including projectile motion and relative velocity, forming the foundation for understanding more complex dynamics."
+references:
+  videos:
+    - custom:
+        title: "Kinematics - Introduction"
+        desc: "Kinematics - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/457af290-9d85-11ed-9442-23246b0af109.mp4"
+    - custom:
+        title: "Concept of Rest and Motion"
+        desc: "Concept of Rest and Motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/044e02f0-b3a2-11ef-b232-7b33504858c5.mp4"
+    - custom:
+        title: "Frame of Reference"
+        desc: "Frame of Reference"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a0398a90-a2fb-11ed-925e-adcb0278abe6.mp4"
+    - custom:
+        title: "Coordinate system – Part 2 (MFP-30)"
+        desc: "Coordinate system – Part 2 (MFP-30)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9fce7bb0-6817-11ee-bd7b-ad507f63239a.mp4"
+    - custom:
+        title: "Coordinate system – Part 1 (MFP-29)"
+        desc: "Coordinate system – Part 1 (MFP-29)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74fa82c0-6ce1-11ee-bec9-ede70b4987fc.mp4"
+    - custom:
+        title: "TYPES OF MOTION"
+        desc: "TYPES OF MOTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6db1c7c0-d7fd-11ef-a43e-0bda8206415e.mp4"
+    - custom:
+        title: "Introduction to vectors - Part 1"
+        desc: "Introduction to vectors - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ef065d00-68be-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Graphical explanation of sinθ and cosθ"
+        desc: "Graphical explanation of sinθ and cosθ"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7a66810-68c0-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "INTRODUCTION TO VECTOR"
+        desc: "INTRODUCTION TO VECTOR"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5a4bf420-8773-11ee-89c0-2946326e90a8.mp4"
+    - custom:
+        title: "Representation of Vector"
+        desc: "Representation of Vector"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b9c3ae90-9414-11ee-89c9-35b6a2e3bb51.mp4"
+    - custom:
+        title: "Introduction to vectors - Part 2"
+        desc: "Introduction to vectors - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4c32bff0-68bf-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Resultant of two vectors - Part 1"
+        desc: "Resultant of two vectors - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b741f9f0-68bf-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Resultant of two vectors - Part 2"
+        desc: "Resultant of two vectors - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8920c870-68c0-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Vector Addition -I (Graphical & Analytical Method)"
+        desc: "Vector Addition -I (Graphical & Analytical Method)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2afdd940-e849-11ee-a1e9-1545d68f0a0c. Vector addition_analytical and graphical_480"
+    - custom:
+        title: "Vector Addition II (Cartesian method)"
+        desc: "Vector Addition II (Cartesian method)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3331e790-e200-11ee-8517-e3e2afcecb9f.mp4"
+    - custom:
+        title: "Representation of vectors in cartesian co-ordinate system - Part 2"
+        desc: "Representation of vectors in cartesian co-ordinate system - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/73f0abd0-68c2-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Orthogonal unit vectors"
+        desc: "Orthogonal unit vectors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/41d31f60-68c3-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Dot product of vectors"
+        desc: "Dot product of vectors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0656d280-68c6-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Vector Multiplication – Dot Product"
+        desc: "Vector Multiplication – Dot Product"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9de62a0-0301-11ef-a50b-d9e71a2ce689.mp4"
+    - custom:
+        title: "Vector Multiplication – Dot Product – II (PYQs)"
+        desc: "Vector Multiplication – Dot Product – II (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10b65390-030c-11ef-bde3-912651bdcee6.mp4"
+    - custom:
+        title: "Dot product operation of vectors in terms of its components"
+        desc: "Dot product operation of vectors in terms of its components"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96778f50-68c4-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Operation on vectors - Part 1"
+        desc: "Operation on vectors - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b8581a0-68c1-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Operation on vectors - Part 2"
+        desc: "Operation on vectors - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7f6621d0-68c1-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Cross product of vectors"
+        desc: "Cross product of vectors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/973f7dc0-68c5-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Vector Multiplication – Cross Product -II"
+        desc: "Vector Multiplication – Cross Product -II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8721fa00-1817-11ef-9249-25c08b3803f9.mp4"
+    - custom:
+        title: "Vector Multiplication – Cross Product -I"
+        desc: "Vector Multiplication – Cross Product -I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b5cc730-1822-11ef-9249-25c08b3803f9.mp4"
+    - custom:
+        title: "Cross product operation between unit vectors"
+        desc: "Cross product operation between unit vectors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8d3cd900-68c3-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Cross product operation between unit vectors (Simple method)"
+        desc: "Cross product operation between unit vectors (Simple method)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dfce63f0-68c3-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Cross product operation of vectors in terms of its components"
+        desc: "Cross product operation of vectors in terms of its components"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31665730-68c5-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Representation of vectors in cartesian co-ordinate system - Part 1"
+        desc: "Representation of vectors in cartesian co-ordinate system - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b3c78d0-68c2-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Position vector in 3 dimensions (Cartesian co-ordinate system)"
+        desc: "Position vector in 3 dimensions (Cartesian co-ordinate system)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f528cf70-68c2-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Problem on position vectors"
+        desc: "Problem on position vectors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6b042340-68c6-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Dependent and Independent Variables - Part 1"
+        desc: "Dependent and Independent Variables - Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e2f46040-68bc-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Dependent and Independent variables - Part 2"
+        desc: "Dependent and Independent variables - Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ee81190-02d9-11ee-b69e-5703bf2eec30.mp4"
+    - custom:
+        title: "Direct and Indirect Proportionality"
+        desc: "Direct and Indirect Proportionality"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e88408f0-02d9-11ee-b69e-5703bf2eec30.mp4"
+    - custom:
+        title: "Types of Function"
+        desc: "Types of Function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e1c0d010-043d-11ee-a830-a1703af68154.mp4"
+    - custom:
+        title: "Applications of maxima and minima in physics (MFP-31)"
+        desc: "Applications of maxima and minima in physics (MFP-31)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7d81550-7c9a-11ee-88ce-0d1cee5bf38b.mp4"
+    - custom:
+        title: "Applications of differential calculus in physics (MFP-07)"
+        desc: "Applications of differential calculus in physics (MFP-07)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2cf8a420-7d67-11ee-90ef-abf2005c3138.mp4"
+    - custom:
+        title: "Applications of trigonometry in physics (MFP-33)"
+        desc: "Applications of trigonometry in physics (MFP-33)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cfd6e780-5ec5-11ee-9e94-3dbe1e434e23.mp4"
+    - custom:
+        title: "Trigonometry for physics (MFP-28)"
+        desc: "Trigonometry for physics (MFP-28)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2c79cf20-5ec6-11ee-9e94-3dbe1e434e23.mp4"
+    - custom:
+        title: "Applications of differential equation in physics (MFP-32)"
+        desc: "Applications of differential equation in physics (MFP-32)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/10b51810-7593-11ee-a759-056e5bd5f653.mp4"
+    - custom:
+        title: "Integration"
+        desc: "Integration"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7c7c28a0-68be-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "Kinematics - Example 2.20"
+        desc: "Kinematics - Example 2.20"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/546fb180-d47d-11ed-a3d2-41623a17dfec.mp4"
+    - custom:
+        title: "Average Velocity"
+        desc: "Average Velocity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1c4145c0-ed5b-11ed-8e49-a3b03068f81b.mp4"
+    - custom:
+        title: "Speed-problem example 2.22 (M-Kinematics 22)"
+        desc: "Speed-problem example 2.22 (M-Kinematics 22)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d824f3e0-1a6a-11ee-b5cd-8b565b92f76e.mp4"
+    - custom:
+        title: "Instantaneous velocity –Example 2.21 (M-Kinematics 21)"
+        desc: "Instantaneous velocity –Example 2.21 (M-Kinematics 21)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c283040-1b2d-11ee-826a-e34c76e62324.mp4"
+    - custom:
+        title: "Instantaneous Acceleration (M-Kinematics 20)"
+        desc: "Instantaneous Acceleration (M-Kinematics 20)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b60420c0-1ff0-11ee-99db-d5a66ce43433.mp4"
+    - custom:
+        title: "Average speed and Instantaneous speed Average velocity and Instantaneous velocity (M-Kinematics 09)"
+        desc: "Average speed and Instantaneous speed Average velocity and Instantaneous velocity (M-Kinematics 09)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ed1e3480-2228-11ee-ab38-a9aa4ff79540.mp4"
+    - custom:
+        title: "Position, Velocity, Speed Vs Time (M-Kinematics 23)"
+        desc: "Position, Velocity, Speed Vs Time (M-Kinematics 23)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e685c420-2558-11ee-b9f3-17431fc9d475.mp4"
+    - custom:
+        title: "Relative motion: 1D"
+        desc: "Relative motion: 1D"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a38a220-e4f4-11ee-83e7-1173ad2e39af. Relative motion 1D_480"
+    - custom:
+        title: "Relative Velocity in One and Two Dimensional Motion (when they travel in the same direction)"
+        desc: "Relative Velocity in One and Two Dimensional Motion (when they travel in the same direction)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59fec920-e5e7-11ee-92c6-7b88731de898.mp4"
+    - custom:
+        title: "Motion along one dimension - Relative Velocity"
+        desc: "Motion along one dimension - Relative Velocity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21cd15d0-1d81-11ef-b331-2f19effdf662.mp4"
+    - custom:
+        title: "Relative Velocity : 2D motion (River- man problem)"
+        desc: "Relative Velocity : 2D motion (River- man problem)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8b401070-e132-11ee-890a-53fc494545fc.mp4"
+    - custom:
+        title: "Relative Velocity in One and Two Dimensional Motion (when they travel in the opposite direction)"
+        desc: "Relative Velocity in One and Two Dimensional Motion (when they travel in the opposite direction)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b2466340-e763-11ee-987a-011c1e116f75.mp4"
+    - custom:
+        title: "Relative Velocity : 2D motion II (Rain – man problem)"
+        desc: "Relative Velocity : 2D motion II (Rain – man problem)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76a75940-e06d-11ee-a851-f5ca18e9dc7a. Rain Man problem_Relative velocity_480"
+    - custom:
+        title: "Relative Velocity in One and Two Dimensional Motion(when they travel in the at an angle θ between their d)"
+        desc: "Relative Velocity in One and Two Dimensional Motion(when they travel in the at an angle θ between their d)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eafbb830-fd6a-11ee-bc6d-d9a07a05fbef.mp4"
+    - custom:
+        title: "Deceleration and Negative acceleration (M-Kinematics 26)"
+        desc: "Deceleration and Negative acceleration (M-Kinematics 26)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6d7df5c0-8840-11ee-ab3f-9162e29aecbc.mp4"
+    - custom:
+        title: "Average acceleration – Problem (M-Kinematics 27)"
+        desc: "Average acceleration – Problem (M-Kinematics 27)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/32a7ed50-5df9-11ee-b58e-23d4c2e7b7e1.mp4"
+    - custom:
+        title: "Motion along One Dimension - Part -II"
+        desc: "Motion along One Dimension - Part -II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fdf42f40-e388-11ee-805f-33df2b9c7a50. Motion in a straight line Part II_480"
+    - custom:
+        title: "Motion along One Dimension - Part -I"
+        desc: "Motion along One Dimension - Part -I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dea422c0-e505-11ee-9f71-19ec85a6aeaf. Motion in a straight line-Part I_480"
+    - custom:
+        title: "Motion Under Gravity – I (Concepts)"
+        desc: "Motion Under Gravity – I (Concepts)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d6c95f0-f98c-11ee-81cd-e56860fb5afb.mp4"
+    - custom:
+        title: "Motion Under Gravity – II (Problems)"
+        desc: "Motion Under Gravity – II (Problems)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7a43930-00ad-11ef-bb1c-0d13057c3d11.mp4"
+    - custom:
+        title: "Equations of motion under gravity"
+        desc: "Equations of motion under gravity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb0d2820-19ca-11ef-a9a1-0b83ad4f1077.mp4"
+    - custom:
+        title: "Equations of motion when a body thrown vertically upward"
+        desc: "Equations of motion when a body thrown vertically upward"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d3993e6-7f12-447a-ad91-08c51ede4308.mp4"
+    - custom:
+        title: "Projectile motion – Introduction (M- Kinematics 10)"
+        desc: "Projectile motion – Introduction (M- Kinematics 10)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fa8b5000-11b9-11ee-b413-d54a0502b2ac.mp4"
+    - custom:
+        title: "Introduction"
+        desc: "Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e7d41e20-fd85-11ee-b2a7-a74688858926.mp4"
+    - custom:
+        title: "Projectile in horizontal projection Resultant velocity (Velocity of projectile at any time) (Part - 3)"
+        desc: "Projectile in horizontal projection Resultant velocity (Velocity of projectile at any time) (Part - 3)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/616f5e70-2082-11ee-8e91-c307f73fbc55.mp4"
+    - custom:
+        title: "Projectile in horizontal projection - Speed of the projectile when it hits the ground (Part - 4)"
+        desc: "Projectile in horizontal projection - Speed of the projectile when it hits the ground (Part - 4)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8165890-2084-11ee-8e91-c307f73fbc55.mp4"
+    - custom:
+        title: "Projectile in horizontal projection –Horizontal Range Part 2 (M-Kinematics 12)"
+        desc: "Projectile in horizontal projection –Horizontal Range Part 2 (M-Kinematics 12)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c2afd580-5df8-11ee-be48-bd7c9716a58d.mp4"
+    - custom:
+        title: "Projectile in horizontal and angular projection- Part 1"
+        desc: "Projectile in horizontal and angular projection- Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/511928b0-e68b-11ee-b343-f768d05b6c04.mp4"
+    - custom:
+        title: "HORIZONTAL PROJECTILE MOTION – II (PYQs)"
+        desc: "HORIZONTAL PROJECTILE MOTION – II (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2cb13190-0303-11ef-ab10-3b21f4827804.mp4"
+    - custom:
+        title: "HORIZONTAL PROJECTILE MOTION – I (Concepts)"
+        desc: "HORIZONTAL PROJECTILE MOTION – I (Concepts)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61abb530-0481-11ef-bba4-e7c88e8db0c5.mp4"
+    - custom:
+        title: "Projectile under an angular projection - Example"
+        desc: "Projectile under an angular projection - Example"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e908ac0-0b82-11ee-bfe4-e3ca8061ed82.mp4"
+    - custom:
+        title: "Projectile under an angular projection Example - 2.37 (M -Kinematics 17)"
+        desc: "Projectile under an angular projection Example - 2.37 (M -Kinematics 17)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5362abc0-1fd3-11ee-af3c-b526ef04ce5c.mp4"
+    - custom:
+        title: "ANGULAR PROJECTILE MOTION – II (PYQs)"
+        desc: "ANGULAR PROJECTILE MOTION – II (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8f59e150-fd74-11ee-9825-216c46117ccb.mp4"
+    - custom:
+        title: "ANGULAR PROJECTILE MOTION – I (Concepts)"
+        desc: "ANGULAR PROJECTILE MOTION – I (Concepts)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6e92d70-0236-11ef-b602-817cd4dc6f14.mp4"
+    - custom:
+        title: "Projectile under an angular projection"
+        desc: "Projectile under an angular projection"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11baef30-2e36-11ef-8f8b-9543abaa8ae1.mp4"
+    - custom:
+        title: "Circular Motion"
+        desc: "Circular Motion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/216f4730-48eb-11ef-bcd4-0ba14913a7c6.mp4"
+    - custom:
+        title: "CIRCULAR MOTION"
+        desc: "CIRCULAR MOTION"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0444d340-69f8-11ef-a747-ed7ba7b2b816.mp4"
 ---
 
 

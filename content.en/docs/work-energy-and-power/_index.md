@@ -4,6 +4,160 @@ categories:
     - work-energy-and-power
 weight: 4
 summary: "This chapter defines work as the product of force and displacement, energy as the capacity to do work, and power as the rate at which work is done, establishing the interrelationships among these three fundamental concepts. It covers different forms of energy such as kinetic and potential energy, the work-energy theorem, and the law of conservation of mechanical energy in conservative force fields. The chapter also discusses elastic and inelastic collisions, power in terms of average and instantaneous values, and practical applications like efficiency and energy conversion in everyday life."
+references:
+  videos:
+    - custom:
+        title: "WORK AND ENERGY"
+        desc: "WORK AND ENERGY"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6404806925bd44feb6e44fc6e527d9f8.mp4"
+    - custom:
+        title: "WORK AND EXAMPLE PROBLEM 4.1"
+        desc: "WORK AND EXAMPLE PROBLEM 4.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a8f93c7c899b478186e4620310b770ae.mp4"
+    - custom:
+        title: "Work, Energy and Power - Example 4.1"
+        desc: "Work, Energy and Power - Example 4.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2c564da0-b77a-11ed-acf8-05b1930c3cd4.mp4"
+    - custom:
+        title: "Work - Introduction: Part 02"
+        desc: "Work - Introduction: Part 02"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db08db10-d47b-11ed-8dd6-638d0ba0b773.mp4"
+    - custom:
+        title: "Work - Introduction: Part 01"
+        desc: "Work - Introduction: Part 01"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66045ed0-f4af-11ed-a3bb-1929ab8d6a72.mp4"
+    - custom:
+        title: "EXAMPLE PROBLEM 4.2"
+        desc: "EXAMPLE PROBLEM 4.2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/45eac1f1304440a6bae309338a3a3551.mp4"
+    - custom:
+        title: "EXAMPLE PROBLEM 4.3"
+        desc: "EXAMPLE PROBLEM 4.3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/51b3f15fc7bf40c6bc84ebb10b8dcafb.mp4"
+    - custom:
+        title: "EXAMPLE PROBLEM 4.4"
+        desc: "EXAMPLE PROBLEM 4.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/145d3e9b19ea49a1ba008f337bdf2e5a.mp4"
+    - custom:
+        title: "EXAMPLE PROBLEM 4.5"
+        desc: "EXAMPLE PROBLEM 4.5"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/20b23d95136847b69dd085a19821818b.mp4"
+    - custom:
+        title: "Work done by a constant force"
+        desc: "Work done by a constant force"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db1f6f71837841aaa2fc369225931490.mp4"
+    - custom:
+        title: "Work, Energy and Power Example 4.4"
+        desc: "Work, Energy and Power Example 4.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6d56c300-d478-11ed-88a4-4b9dd97182cb.mp4"
+    - custom:
+        title: "Work, Energy and Power - Example 4.3"
+        desc: "Work, Energy and Power - Example 4.3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdfe8750-f193-11ed-bdea-e73b1f3f8384.mp4"
+    - custom:
+        title: "EXAMPLE PROBLEM 4.6"
+        desc: "EXAMPLE PROBLEM 4.6"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b015116e9ade4b568c12e21d6f3df316.mp4"
+    - custom:
+        title: "Work done by a variable force"
+        desc: "Work done by a variable force"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d52e53d59bad407d82680c1132290073.mp4"
+    - custom:
+        title: "Work, Energy and Power - Example 4.6"
+        desc: "Work, Energy and Power - Example 4.6"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/97a8be30-c96d-11ed-99a4-e9c8383abb2a.mp4"
+    - custom:
+        title: "Work, Power, and Energy Part 3"
+        desc: "Work, Power, and Energy Part 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/116cda60-1ccb-11ef-8de3-b7ba7a173046.mp4"
+    - custom:
+        title: "Work - Kinetic Energy Theorem: Part 1"
+        desc: "Work - Kinetic Energy Theorem: Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a78e1970-eb42-11ed-8291-9d3eb9c1d922.mp4"
+    - custom:
+        title: "Work - kinetic energy theorem part 2 (M-Work, Energy and Power 10)"
+        desc: "Work - kinetic energy theorem part 2 (M-Work, Energy and Power 10)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/623ad620-1b2f-11ee-99d9-3f517169bd05.mp4"
+    - custom:
+        title: "Potential Energy - part 1"
+        desc: "Potential Energy - part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c621c30-ed9f-11ed-bd37-b73857a43d75.mp4"
+    - custom:
+        title: "Potential energy"
+        desc: "Potential energy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b9c86525-b94f-472f-a867-04747db15686.mp4"
+    - custom:
+        title: "Work, Energy and Power - Example 4.8"
+        desc: "Work, Energy and Power - Example 4.8"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bbf608f0-f3e4-11ed-b417-57aa44c8708c.mp4"
+    - custom:
+        title: "Work done by spring force - Problem"
+        desc: "Work done by spring force - Problem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3843b2c0-2074-11ee-996b-93654b392f66.mp4"
+    - custom:
+        title: "Potential energy – part 2 (M-Work,Energy&Power 13)"
+        desc: "Potential energy – part 2 (M-Work,Energy&Power 13)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74fa7090-837b-11ee-a55b-2f2e37621238.mp4"
+    - custom:
+        title: "Work, Energy and Power - Example 4.11"
+        desc: "Work, Energy and Power - Example 4.11"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ccdf6ea0-029d-11ee-b4fb-a1b8dbae3633.mp4"
+    - custom:
+        title: "Conservative force and non conservative force"
+        desc: "Conservative force and non conservative force"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9860c3e5-e587-497a-85fb-39e1ff045cb2.mp4"
+    - custom:
+        title: "Work,energy and Power Example 4.14"
+        desc: "Work,energy and Power Example 4.14"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/28a94f30-e340-11ed-8a25-c15df8b1a98b.mp4"
+    - custom:
+        title: "Law of conservation of energy and Newton’s laws - Problem"
+        desc: "Law of conservation of energy and Newton’s laws - Problem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7cbe5cb0-f000-11ed-b27f-39cb03134b02.mp4"
+    - custom:
+        title: "Law of conservation of energy"
+        desc: "Law of conservation of energy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/059aaacf-5f1a-41c5-83a1-a08235392570.mp4"
+    - custom:
+        title: "MOTION IN A VERTICAL CIRCLE"
+        desc: "MOTION IN A VERTICAL CIRCLE"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d054035-9ff6-4bcd-be45-ffa1c251c57d.mp4"
+    - custom:
+        title: "Definition of power"
+        desc: "Definition of power"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/194f01d8-09a4-414d-b15e-8d25a2732500.mp4"
+    - custom:
+        title: "Unit of power"
+        desc: "Unit of power"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/374074ed-a24e-4c83-b89d-00a395f8b3b9.mp4"
+    - custom:
+        title: "Relation between power and velocity"
+        desc: "Relation between power and velocity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eddba991-f191-4457-8236-6e4986d723b1.mp4"
+    - custom:
+        title: "Collisions (M-Work,Energy&Power 20)"
+        desc: "Collisions (M-Work,Energy&Power 20)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/97857c20-5ec5-11ee-9e94-3dbe1e434e23.mp4"
+    - custom:
+        title: "Work, Power, and Energy Part 9"
+        desc: "Work, Power, and Energy Part 9"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f4582a90-6f6a-11ef-a2d9-63e9316dc0dc.mp4"
+    - custom:
+        title: "Types of collision"
+        desc: "Types of collision"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c39da251-9f69-4f8f-83ab-4a8646a2274c.mp4"
+    - custom:
+        title: "Elastic Collisions in One Dimension"
+        desc: "Elastic Collisions in One Dimension"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9ed0b2c-275e-4a85-9b48-cbef6222c6db.mp4"
+    - custom:
+        title: "Perfect inelastic collision"
+        desc: "Perfect inelastic collision"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/118ed440-e32d-11ed-8ab8-8d63e5d45ee2.m4v"
+    - custom:
+        title: "Perfect inelastic collision"
+        desc: "Perfect inelastic collision"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4f052cd7-94e5-4e06-8322-d65888d059b8.mp4"
 ---
 
 

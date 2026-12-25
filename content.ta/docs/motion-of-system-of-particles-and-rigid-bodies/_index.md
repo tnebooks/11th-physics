@@ -2,6 +2,300 @@
 title: 'துகள்களாலான அமைப்பு மற்றும் திண்மப்பொருட்களின் இயக்கம'
 weight: 5
 summary: "இந்த அலகு துகள்களின் தொகுதிகள் மற்றும் விறைப்புப் பொருள்களுக்கு இயக்க விதிகளை விரிவுபடுத்துகிறது, சுழற்சி இயக்கத்தை விவரிக்க நிறை மையம், முறுக்கு விசை மற்றும் கோண உந்தம் போன்ற கருத்துகளை அறிமுகப்படுத்துகிறது. இது நேரியல் மற்றும் கோண அளவுகளுக்கிடையேயான தொடர்பு, நிலைமத் திருப்பு திறன் மற்றும் அது நிறை பரவலைச் சார்ந்திருப்பது, மற்றும் நிலைமத் திருப்பு திறனைக் கணக்கிடுவதற்கான இணை மற்றும் செங்குத்து அச்சுத் தேற்றங்கள் ஆகியவற்றை உள்ளடக்குகிறது. மேலும், கோண உந்த அழிவின்மை, உருளும் இயக்கத்தின் இயக்கவியல், மற்றும் பல விசைகளின் செயல்பாட்டின் கீழ் விறைப்புப் பொருள்களின் சமநிலைக்கான நிபந்தனைகள் ஆகியவற்றையும் இந்த அலகு விவாதிக்கிறது."
+references:
+  videos:
+    - custom:
+        title: "திண்மப்பொருள் – அறிமுகம்(M-RIGID BODY INTRO 01)"
+        desc: "திண்மப்பொருள் – அறிமுகம்(M-RIGID BODY INTRO 01)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f827cb0-14b5-11ee-a6ae-63b4a379a650.mp4"
+    - custom:
+        title: "நிறை மையம்- II"
+        desc: "நிறை மையம்- II"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b680c690-19c1-11ef-8c18-3db4182baac4.mp4"
+    - custom:
+        title: "நிறை மையம் - I"
+        desc: "நிறை மையம் - I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/399d5930-1a94-11ef-8c4d-0962099d4451.mp4"
+    - custom:
+        title: "நிறை மையம்- I"
+        desc: "நிறை மையம்- I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7c8e87a1-4876-48bd-9d20-043d50d3e731.mp4"
+    - custom:
+        title: "திண்மப் பொருளின் நிறை மையம் – பகுதி 2"
+        desc: "திண்மப் பொருளின் நிறை மையம் – பகுதி 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1de4aec0-9d89-11ed-b4ef-493f34e0709b.mp4"
+    - custom:
+        title: "திண்மப் பொருளின் நிறை மையம் – பகுதி 1"
+        desc: "திண்மப் பொருளின் நிறை மையம் – பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/788f22b0-9e42-11ed-8a68-b5a77dd69ae8.m4v"
+    - custom:
+        title: "இருபுள்ளி நிறைகளின் நிறை மையம் - எடுத்துக்காட்டு 5.1"
+        desc: "இருபுள்ளி நிறைகளின் நிறை மையம் - எடுத்துக்காட்டு 5.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8a298e10-9e43-11ed-a8b1-09514c460a48.m4v"
+    - custom:
+        title: "நிறை மையம் எடுத்துக்காட்டு 5.2"
+        desc: "நிறை மையம் எடுத்துக்காட்டு 5.2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2a93d9f0-b776-11ed-9aa2-4fa246b0eeda.mp4"
+    - custom:
+        title: "இருபுள்ளி நிறைகளின் நிறை மையம்"
+        desc: "இருபுள்ளி நிறைகளின் நிறை மையம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e2c5c7f0-e8e9-11ed-8112-032b0fccf200.mp4"
+    - custom:
+        title: "சூரியன் மற்றும் பூமியின் நிறை மையம்"
+        desc: "சூரியன் மற்றும் பூமியின் நிறை மையம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c00f85d0-f194-11ed-be28-992adebb81c9.mp4"
+    - custom:
+        title: "நிறை மையம் எடுத்துக்காட்டு 5.4"
+        desc: "நிறை மையம் எடுத்துக்காட்டு 5.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6114d5a0-b777-11ed-8148-4d151e56d03d.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம்"
+        desc: "நிறை மையத்தின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d77c6d8fdfa7440e95db195c4f8746d1.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம்"
+        desc: "நிறை மையத்தின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f3cb1f72af004e82b3ee04e8bc948bfd.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம்"
+        desc: "நிறை மையத்தின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0e165bbb55d648cdb1afc30b343413ea.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம்"
+        desc: "நிறை மையத்தின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c95c073b7fe44a9981200b53bd3dbd9.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம்"
+        desc: "நிறை மையத்தின் இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ca56f417192404496735a253bae05f5.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம் – எடுத்துக்காட்டு 5.6"
+        desc: "நிறை மையத்தின் இயக்கம் – எடுத்துக்காட்டு 5.6"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f99f35e0-9d87-11ed-9442-23246b0af109.mp4"
+    - custom:
+        title: "நிறை மையத்தின் இயக்கம் (M-Rigid body 08)"
+        desc: "நிறை மையத்தின் இயக்கம் (M-Rigid body 08)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59d50030-8b75-11ee-bd08-c315226ad407.mp4"
+    - custom:
+        title: "நிறை மையம்- III"
+        desc: "நிறை மையம்- III"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/34da4a50-1a7d-11ef-914f-013b74345465.mp4"
+    - custom:
+        title: "நிறை மையம்-IV"
+        desc: "நிறை மையம்-IV"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/976553f0-1f36-11ef-8f36-6f479f118ec8.mp4"
+    - custom:
+        title: "திருப்புவிசையின் வரையறை"
+        desc: "திருப்புவிசையின் வரையறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3e855b6d9ea14538aaaf3ef62f1e8749.mp4"
+    - custom:
+        title: "திருப்புவிசையின் வரையறை"
+        desc: "திருப்புவிசையின் வரையறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7956d845a70a4aa1bb612e7332a6e6d3.mp4"
+    - custom:
+        title: "திருப்புவிசையின் வரையறை"
+        desc: "திருப்புவிசையின் வரையறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fdf1abef98d944d2866be5325996746c.mp4"
+    - custom:
+        title: "திருப்புவிசையின் வரையறை"
+        desc: "திருப்புவிசையின் வரையறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0eb64510b7b84f0c98bffb6edb5739ea.mp4"
+    - custom:
+        title: "திருப்புவிசையின் வரையறை"
+        desc: "திருப்புவிசையின் வரையறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2511df1b4dc9412cb885cadb8f407b16.mp4"
+    - custom:
+        title: "திருப்பு விசை எடுத்துக்காட்டு 5.9"
+        desc: "திருப்பு விசை எடுத்துக்காட்டு 5.9"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/55f25a30-9fd5-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "திருப்பு விசை – எடுத்துக்காட்டு 5.7"
+        desc: "திருப்பு விசை – எடுத்துக்காட்டு 5.7"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/609e6890-a3ac-11ed-939f-45e962aa8985.mp4"
+    - custom:
+        title: "திருப்புவிசை – பகுதி II (PYQs)"
+        desc: "திருப்புவிசை – பகுதி II (PYQs)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8d8ded50-2a4a-11ef-8168-e968deb646ac.mp4"
+    - custom:
+        title: "திருப்புவிசை – பகுதி I"
+        desc: "திருப்புவிசை – பகுதி I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1844afd0-4a92-11ef-a653-351e74a3ea54.mp4"
+    - custom:
+        title: "திருப்பு விசை"
+        desc: "திருப்பு விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12d30d50-68c9-11ed-9967-8123bb17c88b.mP4"
+    - custom:
+        title: "புவிஈர்ப்பு மையம்"
+        desc: "புவிஈர்ப்பு மையம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f46ee70-68cb-11ed-9967-8123bb17c88b.mp4"
+    - custom:
+        title: "அச்சைப் பொருத்து திருப்புவிசை"
+        desc: "அச்சைப் பொருத்து திருப்புவிசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5aa4ecbd1e6f44edac2df7e92d18de53.mp4"
+    - custom:
+        title: "அச்சைப் பொருத்து திருப்புவிசை"
+        desc: "அச்சைப் பொருத்து திருப்புவிசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a6d08d149cab4196a8351dbbac682e38.mp4"
+    - custom:
+        title: "தனி ஊசலின் மீது செயல்படும் திருப்பு விசை"
+        desc: "தனி ஊசலின் மீது செயல்படும் திருப்பு விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cc89cee0-9fd4-11ed-b617-2777dc0c38d9.mp4"
+    - custom:
+        title: "அச்சைப் பொருத்து திருப்பு விசையை"
+        desc: "அச்சைப் பொருத்து திருப்பு விசையை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e98d5a80-3ac8-11ef-ae6f-db568b6e94f8.mp4"
+    - custom:
+        title: "கோண உந்தம்"
+        desc: "கோண உந்தம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/833ea5e861c74e2880cecb9c47c888af.mp4"
+    - custom:
+        title: "கோண உந்தம் - PYQs"
+        desc: "கோண உந்தம் - PYQs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99a03980-4fee-11ef-8723-0de52cc98006.mp4"
+    - custom:
+        title: "திருப்பு விசை, கோண உந்தம் மற்றும் கோண திசைவேகம்"
+        desc: "திருப்பு விசை, கோண உந்தம் மற்றும் கோண திசைவேகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8706d0bb-b194-4085-ac42-38818dc43b21.mp4"
+    - custom:
+        title: "திண்ம பொருட்களின் சமநிலை,"
+        desc: "திண்ம பொருட்களின் சமநிலை,"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/515ec297529b4e8899601d91afff9a36.mp4"
+    - custom:
+        title: "திண்ம பொருட்களின் சமநிலை,"
+        desc: "திண்ம பொருட்களின் சமநிலை,"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ce67d4f3f434c84b2f9a56d095aedbb.mp4"
+    - custom:
+        title: "திண்மப் பொருட்களின் சமநிலை - பகுதி 1"
+        desc: "திண்மப் பொருட்களின் சமநிலை - பகுதி 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2dc2a450-b779-11ed-8148-4d151e56d03d.mp4"
+    - custom:
+        title: "திண்மப் பொருட்களின் சமநிலை - பகுதி 3"
+        desc: "திண்மப் பொருட்களின் சமநிலை - பகுதி 3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/904bb2c0-f193-11ed-bdea-e73b1f3f8384.mp4"
+    - custom:
+        title: "திண்மப் பொருட்களின் சமநிலை - கணக்கு(M- Rigid Body 18)"
+        desc: "திண்மப் பொருட்களின் சமநிலை - கணக்கு(M- Rigid Body 18)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbfeb360-1819-11ee-8249-a76d0852874d.mp4"
+    - custom:
+        title: "சம நிலையின் வகைகள்"
+        desc: "சம நிலையின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11d9f519eca64fd4a04cd3d4ebb33a3d.mp4"
+    - custom:
+        title: "சம நிலையின் வகைகள்"
+        desc: "சம நிலையின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8d88d9f9cb54f6db6a7516dd426880e.mp4"
+    - custom:
+        title: "சம நிலையின் வகைகள்"
+        desc: "சம நிலையின் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f409fe46ee7b425997dd7b6208d37d6e.mp4"
+    - custom:
+        title: "சமநிலையின் வகைகள் எடுத்துக்காட்டு 5.12"
+        desc: "சமநிலையின் வகைகள் எடுத்துக்காட்டு 5.12"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3aacbe0-e045-11ed-bd7d-7ba71cca2c82.mp4"
+    - custom:
+        title: "சமநிலையின் வகைகள் - எடுத்துக்காட்டு"
+        desc: "சமநிலையின் வகைகள் - எடுத்துக்காட்டு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4931b9a0-0149-11ee-bd11-6754cae9c25f.mp4"
+    - custom:
+        title: "சமநிலையின் வகைகள் (M-RIGID BODY 19)"
+        desc: "சமநிலையின் வகைகள் (M-RIGID BODY 19)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d084d020-1b2c-11ee-826a-e34c76e62324.mp4"
+    - custom:
+        title: "இரட்டை & திருப்புத்திறன்களின் தத்துவம்"
+        desc: "இரட்டை & திருப்புத்திறன்களின் தத்துவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fa7c12b0-0ba5-11f0-b345-db2b93740e05.mp4"
+    - custom:
+        title: "திருப்புத்திறன்களின் தத்துவம்"
+        desc: "திருப்புத்திறன்களின் தத்துவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e1892518-4c26-403d-bcb5-f79a866cf276.mp4"
+    - custom:
+        title: "வட்டப் பாதையில் மிதிவண்டி ஓட்டுபவரின் சாய்வு இயக்கம்"
+        desc: "வட்டப் பாதையில் மிதிவண்டி ஓட்டுபவரின் சாய்வு இயக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b42b7bb3182843c3aa385fbed75172e7.mp4"
+    - custom:
+        title: "வட்டப்பாதையில் மிதிவண்டி ஓட்டுபவரின் சாய்வு இயக்கம்(M- Rigid Body 23)"
+        desc: "வட்டப்பாதையில் மிதிவண்டி ஓட்டுபவரின் சாய்வு இயக்கம்(M- Rigid Body 23)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5bde3690-181a-11ee-8249-a76d0852874d.mp4"
+    - custom:
+        title: "வட்டப்பாதையில் மிதிவண்டி ஓட்டுபவரின் சாய்வு இயக்கம் - எடுத்துக்காட்டு 5.13(M- Rigid Body 24)"
+        desc: "வட்டப்பாதையில் மிதிவண்டி ஓட்டுபவரின் சாய்வு இயக்கம் - எடுத்துக்காட்டு 5.13(M- Rigid Body 24)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c5bf200-181b-11ee-8c0d-39b27db6aea7.mp4"
+    - custom:
+        title: "நிலைம திருப்புத் திறன்"
+        desc: "நிலைம திருப்புத் திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59a11a00a6214d609e14c958cdd29088.mp4"
+    - custom:
+        title: "நிலைமத் திருப்புத்திறன்: PYQs – பகுதி I"
+        desc: "நிலைமத் திருப்புத்திறன்: PYQs – பகுதி I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d724c130-39ec-11ef-be39-95651ad390f5.mp4"
+    - custom:
+        title: "நிலைமத் திருப்புத்திறன் – பகுதி I"
+        desc: "நிலைமத் திருப்புத்திறன் – பகுதி I"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/999012f0-3dd1-11ef-bed3-df4e01f32cf3.mp4"
+    - custom:
+        title: "நிலைமத் திருப்புத்திறன்: PYQs – பகுதி2"
+        desc: "நிலைமத் திருப்புத்திறன்: PYQs – பகுதி2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c38d0c0-4a94-11ef-b906-b56e236c5e74.mp4"
+    - custom:
+        title: "நிலைமத் திருப்புத் திறன், Part 1"
+        desc: "நிலைமத் திருப்புத் திறன், Part 1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/03f781e2-3db4-402d-8df6-dba114a9d63e.mp4"
+    - custom:
+        title: "நிலைமத் திருப்புத் திறன், Part 2"
+        desc: "நிலைமத் திருப்புத் திறன், Part 2"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59e7f8f8-4f03-4538-8659-be7747977062.mp4"
+    - custom:
+        title: "சீரான நிறை அடர்த்தி கொண்ட திண்மத் தண்டின் நிலைமத்திருப்புத்திறன்"
+        desc: "சீரான நிறை அடர்த்தி கொண்ட திண்மத் தண்டின் நிலைமத்திருப்புத்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/666e2670-32bc-11ef-9ee5-cb3190206083.mp4"
+    - custom:
+        title: "சீரான நிறை அடர்த்தி கொண்ட வட்ட வளையத்தின் நிலைம திருப்புத் திறன்"
+        desc: "சீரான நிறை அடர்த்தி கொண்ட வட்ட வளையத்தின் நிலைம திருப்புத் திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/555a7740-32bb-11ef-ad7f-199bcfa6e07f.mp4"
+    - custom:
+        title: "சீரான நிறை அடர்த்தி கொண்ட வட்டத்தட்டின் நிலைமத் திருப்புத்திறன்"
+        desc: "சீரான நிறை அடர்த்தி கொண்ட வட்டத்தட்டின் நிலைமத் திருப்புத்திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/59bb4c70-32d3-11ef-a6d7-3b1a439e8c5b.mp4"
+    - custom:
+        title: "சுழற்சி ஆரம்"
+        desc: "சுழற்சி ஆரம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7ad06940-4043-11ef-9c20-bdf8ee215d64.mp4"
+    - custom:
+        title: "நிலைமத் திருப்புத்திறனின் தேற்றங்கள்"
+        desc: "நிலைமத் திருப்புத்திறனின் தேற்றங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f02966f0-33bf-11ef-9933-b5e7b05f83d0.mp4"
+    - custom:
+        title: "திருப்பு விசை - ஆதியை சார்ந்ததல்ல (M-Rigid Body 20)"
+        desc: "திருப்பு விசை - ஆதியை சார்ந்ததல்ல (M-Rigid Body 20)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ef4617d0-6d7a-11ee-bb5f-bf1495e9bb26.mp4"
+    - custom:
+        title: "திண்ம பொருட்களின் மீது திருப்பு விசையின் விளைவு"
+        desc: "திண்ம பொருட்களின் மீது திருப்பு விசையின் விளைவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/037fa14c-92ed-42fe-a748-8482aa3bb259.mp4"
+    - custom:
+        title: "சுழற்சி இயக்கத்தின் இயக்க ஆற்றல் PYQs"
+        desc: "சுழற்சி இயக்கத்தின் இயக்க ஆற்றல் PYQs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3725afd0-4b23-11ef-b675-ff80a4c49c99.mp4"
+    - custom:
+        title: "சுழற்சி இயக்கத்தில் வேலை, இயக்க ஆற்றல் & திறன்"
+        desc: "சுழற்சி இயக்கத்தில் வேலை, இயக்க ஆற்றல் & திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c072e290-4b31-11ef-8b62-f198a03c7ec6.mp4"
+    - custom:
+        title: "இடப்பெயர்ச்சி மற்றும் சுழற்சி இயக்க அளவுக்கான ஒப்பீடு"
+        desc: "இடப்பெயர்ச்சி மற்றும் சுழற்சி இயக்க அளவுக்கான ஒப்பீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3eefab1-99c7-4ef5-b621-eac6bd5d06b8.mp4"
+    - custom:
+        title: "நழுவுதலும் சறுக்குதலும்"
+        desc: "நழுவுதலும் சறுக்குதலும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3cb0770f-4ff8-44e2-8607-dc7bfa0375c4.mp4"
+    - custom:
+        title: "நழுவுதலற்ற உருளுதலின் இயக்க ஆற்றம்"
+        desc: "நழுவுதலற்ற உருளுதலின் இயக்க ஆற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/67652dfd-b69d-4200-9a60-d0ada4e75e2d.mp4"
+    - custom:
+        title: "சாய்தளத்தில் உருளுதல்"
+        desc: "சாய்தளத்தில் உருளுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/222a34bf-8bb7-42ef-8bfd-8236bce292c2.mp4"
 ---
 
 இயற்பியலில் நாம் காண்பது, புள்ளி நிறைகளை அல்ல, மாறாக திண்மப் பொருட்களே... — மேக்ஸ் பிளாங்க் (Max Planck)
